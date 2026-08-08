@@ -17,13 +17,21 @@ CalyxOS utilizes [Verified Boot](https://source.android.com/security/verifiedboo
 * [Fairphone](https://support.fairphone.com/hc/en-us/articles/9979180437393-Fairphone-OS)
 * [Motorola](https://en-us.support.motorola.com/app/software-security-update)
 
+#### Upcoming devices
+<table class="table table-striped download">
+<tr><th> Device(s) </th><th> OS upgrades </th><th> Security updates </th></tr>
+<tr><td> Pixel 10 </td><td> August 2032 </td><td> August 2032 </td></tr>
+<tr><td> Pixel 10 Pro </td><td> August 2032 </td><td> August 2032 </td></tr>
+<tr><td> Pixel 10 Pro XL </td><td> August 2032 </td><td> August 2032 </td></tr>
+</table>
+
 #### Modern devices
 <table class="table table-striped download">
 <tr><th> Device(s) </th><th> OS upgrades </th><th> Security updates </th></tr>
 <tr><td> The Fairphone (Gen. 6) </td><td> Android 17* </td><td> June 2033* </td></tr>
 <tr><td> Fairphone 5 </td><td> Android 17* </td><td> September 2031* </td></tr>
 <tr><td> Motorola moto g 5G - 2024 </td><td> Android 17* </td><td> March 2027* </td></tr>
-<tr><td> Motorola moto g84 5G </td><td> Android 17* </td><td> December 2026* </td></tr>
+<tr><td> Motorola moto g84 5G </td><td> Android 17* </td><td> February 2027* </td></tr>
 <tr><td> Motorola moto g34 5G, g45 5G </td><td> Android 17* </td><td> January 2027* </td></tr>
 <tr><td> Pixel 10a </td><td> March 2033* </td><td> March 2033* </td></tr>
 <tr><td> Pixel 9a </td><td> April 2032 </td><td> April 2032 </td></tr>
@@ -31,24 +39,24 @@ CalyxOS utilizes [Verified Boot](https://source.android.com/security/verifiedboo
 <tr><td> Pixel 8a </td><td> May 2031 </td><td> May 2031 </td></tr>
 <tr><td> Pixel 8, 8 Pro </td><td> October 2030 </td><td> October 2030 </td></tr>
 <tr><td> Pixel Fold </td><td> June 2028 </td><td> June 2028 </td></tr>
-<tr><td> Pixel Tablet </td><td> December 2026 </td><td> June 2028 </td></tr>
+<tr><td> Pixel Tablet </td><td> June 2028 </td><td> June 2028 </td></tr>
 <tr><td> Pixel 7a </td><td> May 2028 </td><td> May 2028 </td></tr>
 <tr><td> Pixel 7, 7 Pro </td><td> October 2027 </td><td> October 2027 </td></tr>
 <tr><td> Pixel 6a </td><td> July 2027 </td><td> July 2027 </td></tr>
-<tr><td> Pixel 6, 6 Pro </td><td> December 2026 </td><td> December 2026 </td></tr>
-<tr><td> SHIFTphone 8 </td><td> Android 17* </td><td> December 2026* </td></tr>
+<tr><td> SHIFTphone 8 </td><td> Android 17* </td><td> February 2027* </td></tr>
 </table>
 
 #### Extended support
 <table class="table table-striped download">
 <tr><th> Device(s) </th><th> OS upgrades </th><th> Security updates </th></tr>
-<tr><td> Fairphone 4 </td><td> Android 17 </td><td> December 2026 </td></tr>
-<tr><td> Motorola moto g52 </td><td> Android 17* </td><td> December 2026 </td></tr>
-<tr><td> Motorola moto g42 </td><td> Android 17* </td><td> December 2026 </td></tr>
-<tr><td> Motorola moto g32 </td><td> Android 17* </td><td> December 2026 </td></tr>
-<tr><td> Pixel 5a (5G) </td><td> Android 17* </td><td> December 2026 </td></tr>
-<tr><td> Pixel 4a (5G) </td><td> Android 17* </td><td> December 2026 </td></tr>
-<tr><td> Pixel 5 </td><td> Android 17* </td><td> December 2026 </td></tr>
+<tr><td> Fairphone 4 </td><td> Android 17* </td><td> February 2027 </td></tr>
+<tr><td> Motorola moto g52 </td><td> Android 17* </td><td> February 2027 </td></tr>
+<tr><td> Motorola moto g42 </td><td> Android 17* </td><td> February 2027 </td></tr>
+<tr><td> Motorola moto g32 </td><td> Android 17* </td><td> February 2027 </td></tr>
+<tr><td> Pixel 6, 6 Pro </td><td> Android 17* </td><td> February 2027 </td></tr>
+<tr><td> Pixel 5a (5G) </td><td> Android 17* </td><td> February 2027 </td></tr>
+<tr><td> Pixel 4a (5G) </td><td> Android 17* </td><td> February 2027 </td></tr>
+<tr><td> Pixel 5 </td><td> Android 17* </td><td> February 2027 </td></tr>
 </table>
 
 #### No longer supported
@@ -64,7 +72,11 @@ CalyxOS utilizes [Verified Boot](https://source.android.com/security/verifiedboo
 <tr><td> Xiaomi Mi A2 </td><td> Android 11 </td><td> February 2022 </td></tr>
 </table>
 
-\* We generally intend to get monthly security updates out as soon as possible after their release. The process takes some time since we don't get early access but generally the goal is to get them out to the stable channel in the same week as AOSP release. Major version updates (such as the current Android 17 release) take longer because we have to port all of our changes to the new version, which can be a lot of work.
+\* We generally intend to get monthly security updates out as soon as possible after their release. The process takes some time since we don't get early access but our goal is to get them out to the stable channel in the same week as AOSP release. Major version updates (such as the Android 16 → 17 or QPRs) take longer because we have to port all of our changes to the new version, which can be a lot of work.
+
+**Extended Devices notice**: Devices under extended support no longer receive updates from their original equipment manufacturer (OEM). CalyxOS keeps maintaining them for as long as possible, but some parts of the device, like OEM firmware, can no longer be patched. That means any security vulnerabilities found after the OEM's last update will stay unfixed. If security matters to you, we recommend moving to a device listed under "Modern devices" above.
+
+**Older Android versions**: CalyxOS support can also end because of the Android version a device is on. Even if the manufacturer still provides updates for it on an older Android version, our team doesn't always have the capacity to bring it up to the latest Android version nor maintain older Android versions for years alongside the latest version used by other devices. Devices that fall behind may move to "Extended support" or "No longer supported" earlier than their manufacturer's end date.
 
 ### Preferences for supporting a new device
 1. Android 17.0, available now, or eventually:

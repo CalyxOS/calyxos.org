@@ -7,7 +7,11 @@ android_versions:
   - 13
   - 11
 upcoming_codenames:
+  - mustang
+  - blazer
+  - frankel
 upcoming_brands:
+  - pixel
 modern_codenames:
   - FP6
   - FP5
@@ -154,7 +158,34 @@ stallion:
   brand: pixel
   model: Pixel 10a
   manufacturer_support_ends: 2033-03
-  calyxos_support_ends: tbd
+  calyxos_support_ends: 2033-03
+  sim: "dual"
+  esim: "dual"
+  android: 17
+  web_install: true
+mustang:
+  brand: pixel
+  model: Pixel 10 Pro XL
+  manufacturer_support_ends: 2032-08
+  calyxos_support_ends: 2032-08
+  sim: "dual"
+  esim: "dual"
+  android: 17
+  web_install: true
+blazer:
+  brand: pixel
+  model: Pixel 10 Pro
+  manufacturer_support_ends: 2032-08
+  calyxos_support_ends: 2032-08
+  sim: "dual"
+  esim: "dual"
+  android: 17
+  web_install: true
+frankel:
+  brand: pixel
+  model: Pixel 10
+  manufacturer_support_ends: 2032-08
+  calyxos_support_ends: 2032-08
   sim: "dual"
   esim: "dual"
   android: 17
