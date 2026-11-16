@@ -212,6 +212,30 @@
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a527edfe_078cb936",
+        "filename": "pages/docs/guide/android-auto/index.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1000109
+      },
+      "writtenOn": "2026-11-16T16:23:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2236de20_8160a34b",
+      "range": {
+        "startLine": 15,
+        "startChar": 91,
+        "endLine": 15,
+        "endChar": 100
+      },
+      "revId": "14ab082d8c7c6322d69154534bd8bede9a4a460c",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d0cea7ce_42d2afb0",
@@ -225,6 +249,30 @@
       "writtenOn": "2026-09-14T16:21:59Z",
       "side": 1,
       "message": "```suggestion\nAfter that, you can connect it to your car, and follow the steps indicated on the screen. You can download the required apps from Aurora Store.\n```",
+      "range": {
+        "startLine": 17,
+        "startChar": 65,
+        "endLine": 17,
+        "endChar": 74
+      },
+      "revId": "14ab082d8c7c6322d69154534bd8bede9a4a460c",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bcb14101_e37e0a78",
+        "filename": "pages/docs/guide/android-auto/index.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1000109
+      },
+      "writtenOn": "2026-11-16T16:23:07Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "d0cea7ce_42d2afb0",
       "range": {
         "startLine": 17,
         "startChar": 65,
