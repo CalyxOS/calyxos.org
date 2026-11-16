@@ -238,6 +238,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0f69e4b4_aceaaa6e",
+        "filename": "pages/docs/guide/android-auto/index.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1000109
+      },
+      "writtenOn": "2026-11-16T17:21:53Z",
+      "side": 1,
+      "message": "https://github.com/rik-shaw/aa-stubs (from iodé)\n\nhas a simpler repo instead of three separate links to different stuff.\nI linked it instead, what do you think?",
+      "parentUuid": "c5508ca0_a46bbc19",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 2
+      },
+      "revId": "14ab082d8c7c6322d69154534bd8bede9a4a460c",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d0cea7ce_42d2afb0",
         "filename": "pages/docs/guide/android-auto/index.md",
         "patchSetId": 2
