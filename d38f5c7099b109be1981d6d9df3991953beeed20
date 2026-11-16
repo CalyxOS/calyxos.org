@@ -307,6 +307,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "74a0079d_dd9de708",
+        "filename": "pages/docs/guide/app-compatibility/index.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1000109
+      },
+      "writtenOn": "2026-11-16T17:52:38Z",
+      "side": 1,
+      "message": "It\u0027s called DroidGuard, but I can\u0027t really tell you what it does, kind of impossible without decompiling.",
+      "parentUuid": "a0600fb0_063137e4",
+      "range": {
+        "startLine": 20,
+        "startChar": 0,
+        "endLine": 20,
+        "endChar": 261
+      },
+      "revId": "d38f5c7099b109be1981d6d9df3991953beeed20",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ed57fc92_1af49298",
         "filename": "pages/docs/guide/app-compatibility/index.md",
         "patchSetId": 3
