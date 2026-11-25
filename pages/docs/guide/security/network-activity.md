@@ -22,6 +22,17 @@ These network connections are initiated by the operating system itself (or micro
   <td>Used to check for [[Over-The-Air => OTA]] CalyxOS system updates.</td>
 </tr>
 <tr>
+<<<<<<< PATCH SET (c2554b11a92b79ee0d753f47cc15e2092576caf0 Network activity: Add domain used for Lupin)
+  <td>fdroid.calyxos.org</td>
+  <td>Used for the system app updater found in Settings -> Apps.</td>
+</tr>
+<tr>
+  <td>www.bromite.org</td>
+  <td>To update the anti-tracking filters built into the OS.</td>
+</tr>
+<tr>
+=======
+>>>>>>> BASE      (99140a402fa17ae155c0ebca33d59e5d136cb589 Remove Bromite domain from Network Activity page)
   <td>api.positon.xyz</td>
   <td>Used by microG as an online location service. Only used if you selected it, you can disable or modify it in microG settings.</td>
 </tr>
