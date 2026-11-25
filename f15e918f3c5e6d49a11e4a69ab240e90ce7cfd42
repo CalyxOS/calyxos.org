@@ -16,6 +16,24 @@
       "message": "Might as well replace this with fdroid.calyxos.org which is used in lupin updater",
       "revId": "f15e918f3c5e6d49a11e4a69ab240e90ce7cfd42",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dabe50bc_7bb64e55",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000109
+      },
+      "writtenOn": "2026-11-25T20:52:46Z",
+      "side": 1,
+      "message": "True, but I think that would have to be in system connections since we shouldn\u0027t tell people to disable the system updater. Let\u0027s merge this first.",
+      "parentUuid": "1e5a5392_831ccd65",
+      "revId": "f15e918f3c5e6d49a11e4a69ab240e90ce7cfd42",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
