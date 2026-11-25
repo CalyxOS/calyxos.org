@@ -22,6 +22,10 @@ These network connections are initiated by the operating system itself (or micro
   <td>Used to check for [[Over-The-Air => OTA]] CalyxOS system updates.</td>
 </tr>
 <tr>
+  <td>fdroid.calyxos.org</td>
+  <td>Used for the system app updater found in Settings -> Apps.</td>
+</tr>
+<tr>
   <td>www.bromite.org</td>
   <td>To update the anti-tracking filters built into the OS.</td>
 </tr>
