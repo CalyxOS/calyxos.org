@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b0ab48dd_acf54d6b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000109
+      },
+      "writtenOn": "2026-11-25T21:16:40Z",
+      "side": 1,
+      "message": "Other changes should be merged first, such as removing unused domains",
+      "revId": "c2554b11a92b79ee0d753f47cc15e2092576caf0",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
