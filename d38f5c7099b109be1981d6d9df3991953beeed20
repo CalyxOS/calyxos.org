@@ -118,6 +118,30 @@
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f17c12e8_fdca558d",
+        "filename": "pages/docs/guide/app-compatibility/index.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000109
+      },
+      "writtenOn": "2026-11-25T20:46:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3349a117_2875fded",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 278
+      },
+      "revId": "d38f5c7099b109be1981d6d9df3991953beeed20",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a088ba01_85cda03f",
@@ -237,6 +261,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b494ffd3_6e1e4fae",
+        "filename": "pages/docs/guide/app-compatibility/index.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1000109
+      },
+      "writtenOn": "2026-11-25T20:46:45Z",
+      "side": 1,
+      "message": "I think this should be addressed in microG strings, I think that may add too much cruft in here...",
+      "parentUuid": "e45ed431_81b24a0f",
+      "range": {
+        "startLine": 17,
+        "startChar": 45,
+        "endLine": 17,
+        "endChar": 71
+      },
+      "revId": "d38f5c7099b109be1981d6d9df3991953beeed20",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a0600fb0_063137e4",
         "filename": "pages/docs/guide/app-compatibility/index.md",
         "patchSetId": 3
@@ -329,6 +377,30 @@
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9ce8a71_f027401b",
+        "filename": "pages/docs/guide/app-compatibility/index.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1000109
+      },
+      "writtenOn": "2026-11-25T20:46:45Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "74a0079d_dd9de708",
+      "range": {
+        "startLine": 20,
+        "startChar": 0,
+        "endLine": 20,
+        "endChar": 261
+      },
+      "revId": "d38f5c7099b109be1981d6d9df3991953beeed20",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ed57fc92_1af49298",
@@ -342,6 +414,30 @@
       "writtenOn": "2026-11-09T20:07:08Z",
       "side": 1,
       "message": "On this page or a linked page here, we should consider mentioning the planned 2027  app licensing restriction and the Keep Android Open campain.",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 21,
+        "endChar": 217
+      },
+      "revId": "d38f5c7099b109be1981d6d9df3991953beeed20",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d666845a_c4bed0c8",
+        "filename": "pages/docs/guide/app-compatibility/index.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1000109
+      },
+      "writtenOn": "2026-11-25T20:46:45Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "ed57fc92_1af49298",
       "range": {
         "startLine": 21,
         "startChar": 0,
