@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e9bb64ed_bf11d474",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000136
+      },
+      "writtenOn": "2026-11-30T20:16:51Z",
+      "side": 1,
+      "message": "Added edits from change#38690 and some minor grammatical edits.",
+      "revId": "eb0075efd82f4c83f692ff490c3c1409a74cedc1",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
