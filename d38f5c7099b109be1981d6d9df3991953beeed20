@@ -283,6 +283,30 @@
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d17bd1b_de5678e7",
+        "filename": "pages/docs/guide/app-compatibility/index.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1000136
+      },
+      "writtenOn": "2026-12-01T22:55:49Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "b494ffd3_6e1e4fae",
+      "range": {
+        "startLine": 17,
+        "startChar": 45,
+        "endLine": 17,
+        "endChar": 71
+      },
+      "revId": "d38f5c7099b109be1981d6d9df3991953beeed20",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a0600fb0_063137e4",
