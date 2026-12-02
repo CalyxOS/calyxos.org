@@ -24,6 +24,12 @@ There are a few things you must do to prepare your device to accept a new operat
 
 On brand new devices, especially those obtained from a carrier, it's better to remove the SIM card from the device before starting it for the first time, to help with the "OEM Unlocking" step below.
 
+#### Remove all Google accounts (FRP)
+
+Google's FRP (Factory Reset Protection) is a mechanism to protect stolen devices from being used without the rightful owner. Unfortunately, FRP does not work with CalyxOS, and can cause troubles when it comes time to relock the bootloader or use the system.
+
+While we've restored some logic to automatically disable it in CalyxOS, your safest bet is to remove your accounts before installation, in **Settings** &rarr; **Accounts...** (menu varies by Android version)
+
 #### Enable Developer Options
 
 **Settings** &rarr; **About Phone** &rarr; tap **Build number** 7 times
@@ -47,7 +53,7 @@ This step might fail if there is no internet connection. In that case, connect t
 ### Download factory image
 
 
-<a class="btn" href="https://release.calyxos.org/factory/panther/17/panther-factory-260800521.zip">Download CalyxOS Image</a>
+<a class="btn" href="https://release.calyxos.org/factory/panther/17/panther-factory-260800550.zip">Download CalyxOS Image</a>
 
 
 Save this image in the same directory as device-flasher. This image will **only** work for **Pixel 7 (panther)**. Any attempt to install this image on a different device model may brick (destroy) the Android device.
@@ -60,10 +66,10 @@ Once downloaded, the next step is to verify the image. This step is optional, bu
 
 To verify the image, open a terminal window on the host computer where you saved the image and run the command:
 
-{% assign image = "https://release.calyxos.org/factory/panther/17/panther-factory-260800521.zip" | split: "/" | last %}
+{% assign image = "https://release.calyxos.org/factory/panther/17/panther-factory-260800550.zip" | split: "/" | last %}
 {% include install/mac_image_digest.md filename=image %}
 
-And ensure the result says `1204a65a70c26f1078e604a4fa9dc4c0943c04b752dbf80158d4615d9a690ffa`. This is the unique digest of the image file. If it doesn't match, then you have a corrupted or incorrect file.
+And ensure the result says `15170d23a9e1e9aae9be7422de84a90fcdb9971829943e14f95ee0a11586bf87`. This is the unique digest of the image file. If it doesn't match, then you have a corrupted or incorrect file.
 
 ## Install CalyxOS
 
