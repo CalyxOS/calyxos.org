@@ -22,6 +22,30 @@
       },
       "revId": "9502af3fb5734dcfbc507ee78dddbed85c32ee03",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9adccea0_3e6f11a3",
+        "filename": "pages/docs/guide/android-auto/index.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1000136
+      },
+      "writtenOn": "2026-12-02T22:11:26Z",
+      "side": 1,
+      "message": "I just installed the latest and tested this out, you\u0027re right that is now on by default. I\u0027ll remove this section.",
+      "parentUuid": "8baafa83_d9ae9be8",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 44
+      },
+      "revId": "9502af3fb5734dcfbc507ee78dddbed85c32ee03",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
