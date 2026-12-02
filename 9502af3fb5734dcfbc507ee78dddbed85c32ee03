@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8baafa83_d9ae9be8",
+        "filename": "pages/docs/guide/android-auto/index.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1000109
+      },
+      "writtenOn": "2026-12-02T05:40:12Z",
+      "side": 1,
+      "message": "It doesn\u0027t seem like this is something that people have to do manually. At least here, that option is already the default, so this is more likely to cause confusion than help anyone.",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 44
+      },
+      "revId": "9502af3fb5734dcfbc507ee78dddbed85c32ee03",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
