@@ -34,6 +34,24 @@
       "parentUuid": "8ebec825_ffeba362",
       "revId": "1f4485fdec81193899475aa7bfeefba214146510",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aafa23f8_40965247",
+        "filename": "pages/docs/guide/android-auto/index.md",
+        "patchSetId": 9
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1000136
+      },
+      "writtenOn": "2026-12-02T22:32:36Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "8ebec825_ffeba362",
+      "revId": "1f4485fdec81193899475aa7bfeefba214146510",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
