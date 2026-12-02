@@ -24,6 +24,30 @@
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "de58fcab_0f0581ee",
+        "filename": "pages/docs/guide/device-support/index.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1000136
+      },
+      "writtenOn": "2026-12-02T23:24:25Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "377df030_87a9f835",
+      "range": {
+        "startLine": 41,
+        "startChar": 96,
+        "endLine": 41,
+        "endChar": 106
+      },
+      "revId": "577151eb931eb927428fac9e71b9c58d8a5dc9d9",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "889c37a8_92ad4018",
@@ -37,6 +61,30 @@
       "writtenOn": "2026-12-02T23:09:54Z",
       "side": 1,
       "message": "```suggestion\n\\* We generally intend to get monthly security updates out as soon as possible after their release. The process takes some time since we don\u0027t get early access but our goal is to get them out to the stable channel in the same week as AOSP release. Major version updates (such as the Android 16 → 17 or QPRs) take longer because we have to port all of our changes to the new version, which can be a lot of work.\n```",
+      "range": {
+        "startLine": 67,
+        "startChar": 304,
+        "endLine": 67,
+        "endChar": 306
+      },
+      "revId": "577151eb931eb927428fac9e71b9c58d8a5dc9d9",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b4cee1d2_ebfde007",
+        "filename": "pages/docs/guide/device-support/index.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1000136
+      },
+      "writtenOn": "2026-12-02T23:24:25Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "889c37a8_92ad4018",
       "range": {
         "startLine": 67,
         "startChar": 304,
