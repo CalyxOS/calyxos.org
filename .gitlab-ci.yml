@@ -1,6 +1,14 @@
+# SPDX-FileCopyrightText: The Calyx Institute
+# SPDX-License-Identifier: Apache-2.0
+
+include:
+  - project: 'CalyxOS/ci-templates'
+    file: '/.gerrit-ci-template.yml'
+
 stages:
   - docker
   - pages
+  - vote
 
 .ruby:
   image: ruby:3.4
@@ -52,3 +60,7 @@ build:
     - docker push "$CI_REGISTRY_IMAGE:$CI_COMMIT_SHA"
   only:
     - main
+
+gerrit-vote-success:
+  variables:
+    VOTE_STATUS_MSG: "Preview: $CI_PAGES_URL/$CI_COMMIT_REF_SLUG\n\nGitLab CI pipeline passed: "
