@@ -15,14 +15,29 @@ stages:
 pages:
   stage: pages
   extends: .ruby
+  variables:
+    PAGES_PREFIX: "$CI_COMMIT_REF_SLUG"
   script:
     # - bundle exec rake update-releases
     # - bundle exec rake update-apps
     # - bundle exec rake generate-data-pages
-    - bundle exec jekyll build -d public --future --baseUrl "/calyxos.org"
+    - bundle exec jekyll build -d public --future --baseUrl "/$CI_PROJECT_NAME/$PAGES_PREFIX"
+  pages:
+    path_prefix: "$PAGES_PREFIX"
+    expire_in: 1 week
+  environment:
+    name: "Pages / $PAGES_PREFIX"
+    url: $CI_PAGES_URL
   artifacts:
     paths:
     - public
+  rules:
+    # Deploy the default branch (e.g. main) to the root URL with no prefix
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+      variables:
+        PAGES_PREFIX: ""
+    # Deploy all other branches to their own subpath
+    - if: $CI_COMMIT_BRANCH
 
 build:
   image: docker:29
