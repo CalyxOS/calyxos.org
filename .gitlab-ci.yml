@@ -23,8 +23,6 @@ pages:
   artifacts:
     paths:
     - public
-  only:
-    - main
 
 build:
   image: docker:29
