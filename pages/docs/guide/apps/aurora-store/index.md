@@ -15,7 +15,7 @@ autolink: true
 Aurora Store is an open source, alternative way to access to Google Play Store. With Aurora Store, you can 
 download apps, update existing apps, search for apps, get details about in-app trackers, spoof your location and much more.
 
-Aurora Store allows you to access Google Play Store using either anonymous credentials, or your own Google Account.
+Aurora Store allows you to access the Google Play Store using either anonymous credentials, or your own Google Account.
 
 ### Aurora Store Security
 
