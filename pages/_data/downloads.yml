@@ -3,1686 +3,1686 @@ stable:
 - name: The Fairphone (Gen. 6)
   brand: fairphone
   codename: FP6
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/FP6/17/FP6-factory-260800550.zip
-  factory_sha256: 2c638de0458403750bad1ea6a3c36c411d616edebf42d7ec3857c9b084061327
-  ota_link: https://release.calyxos.org/ota/FP6/17/FP6-ota_update-260800550.zip
-  ota_sha256: 12c8116e7fcfa2fbad603bc893fdc3422ab24fd5e295916b0b1305d9e1a64f81
-  incremental_link:
-  incremental_sha256:
-  incremental_old_build:
-  date: '2026-11-27'
+  factory_link: https://release.calyxos.org/factory/FP6/17/FP6-factory-260800620.zip
+  factory_sha256: 07b87704ef8b1857e48661b3358c3969969e101e24e660ce165d819d351fd110
+  ota_link: https://release.calyxos.org/ota/FP6/17/FP6-ota_update-260800620.zip
+  ota_sha256: e9a6f28c524cce3d1fb496d5ffe66753db86c3c96c14b928f39225f587e58867
+  incremental_link: https://release.calyxos.org/ota/FP6/17/FP6-incremental-260800550-260800620.zip
+  incremental_sha256: 30ece847be289bc07018aec360c8134db398d00fac4e9335c9c8fff3199a8561
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Fairphone 5
   brand: fairphone
   codename: FP5
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/FP5/17/FP5-factory-260800550.zip
-  factory_sha256: 5f7e688bf843bf40b436ea52cf3d26b7f69d90e0829cd6215eff2051dc2573dc
-  ota_link: https://release.calyxos.org/ota/FP5/17/FP5-ota_update-260800550.zip
-  ota_sha256: b1033c1fa15e092b11724051d243dbf3cca9c2ef774f38c78c972a426acd3a4f
-  incremental_link: https://release.calyxos.org/ota/FP5/17/FP5-incremental-260800521-260800550.zip
-  incremental_sha256: '0791c074fb056f14a389a29f123bfb59d846bbbaed06d99397985106a5e45e7d'
-  incremental_old_build: '260800521'
-  date: '2026-11-27'
+  factory_link: https://release.calyxos.org/factory/FP5/17/FP5-factory-260800620.zip
+  factory_sha256: 9d07b9dee853bb7273ad368b80faebba4cf8935f3cffd4462980555e8c083128
+  ota_link: https://release.calyxos.org/ota/FP5/17/FP5-ota_update-260800620.zip
+  ota_sha256: 3d8cc93874e36bd406cc3caf509e8a37a19cbdc2e9dd6c450bccc98a0acb934b
+  incremental_link: https://release.calyxos.org/ota/FP5/17/FP5-incremental-260800550-260800620.zip
+  incremental_sha256: aa109eb863294387d57dc72fcd9be31933f892e0fb98298b7d63744e74cf25a1
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Fairphone 4
   brand: fairphone
   codename: FP4
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/FP4/17/FP4-factory-260800550.zip
-  factory_sha256: e3b6dee66f050b6a41d7cefaa11d38d794ce948a311408562ed37a8738dcb482
-  ota_link: https://release.calyxos.org/ota/FP4/17/FP4-ota_update-260800550.zip
-  ota_sha256: 675aa0d21d8a09b1382ef63bb418914c0be9f8d014963b68f88f64a3b62a03bc
-  incremental_link: https://release.calyxos.org/ota/FP4/17/FP4-incremental-260800521-260800550.zip
-  incremental_sha256: aa42a2a1f60beb6ff0ff49a447e1577e38b57a02ac118e80d5f9fc5b5bcf6213
-  incremental_old_build: '260800521'
-  date: '2026-11-27'
+  factory_link: https://release.calyxos.org/factory/FP4/17/FP4-factory-260800620.zip
+  factory_sha256: 1976c3d3fe09e7798517b8689813b5603bb84297902264c90710cf3cb25276fe
+  ota_link: https://release.calyxos.org/ota/FP4/17/FP4-ota_update-260800620.zip
+  ota_sha256: b0168b1eca5318ad2323d7b6794ef80f33bb7669382a709f5f83168fdf5239ff
+  incremental_link: https://release.calyxos.org/ota/FP4/17/FP4-incremental-260800550-260800620.zip
+  incremental_sha256: cd31caa3a7384f92e77d7773e637e30678e8a8e5bdb18bc1148fe13b2da84989
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: moto g 5G - 2024
   brand: motorola
   codename: fogo
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/fogo/17/fogo-factory-260800550.zip
-  factory_sha256: 3a84ee13018ebc8d9562fb86fe7286b405228b4388f7e0eb3be0a636a8553d42
-  ota_link: https://release.calyxos.org/ota/fogo/17/fogo-ota_update-260800550.zip
-  ota_sha256: ce92fcab573a403fce7e1b8d266f3a8affdc414f8c1402a985db688404bec3ff
-  incremental_link: https://release.calyxos.org/ota/fogo/17/fogo-incremental-260800521-260800550.zip
-  incremental_sha256: 9c149a149bd86cc938659b356046359bc10e070afe7503e3d427316b472a3087
-  incremental_old_build: '260800521'
-  date: '2026-11-27'
+  factory_link: https://release.calyxos.org/factory/fogo/17/fogo-factory-260800620.zip
+  factory_sha256: 0bfe84d60383900c4cff6b22a1a87930fa700160a1f5c0494af80678ca46da1f
+  ota_link: https://release.calyxos.org/ota/fogo/17/fogo-ota_update-260800620.zip
+  ota_sha256: b2c566c921ac94300958ff1c8d9c923157adf393c8ba5961a29af59fad57e217
+  incremental_link: https://release.calyxos.org/ota/fogo/17/fogo-incremental-260800550-260800620.zip
+  incremental_sha256: e04a3ba2d30e4bb939e86cd833a43e3275c9f4b689708b3f82c818ebb3724a15
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: moto g84 5G
   brand: motorola
   codename: bangkk
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/bangkk/17/bangkk-factory-260800550.zip
-  factory_sha256: 52f32627176f7c000e8c60bc74c2244476dc92533d894b180cf7c58336761e7e
-  ota_link: https://release.calyxos.org/ota/bangkk/17/bangkk-ota_update-260800550.zip
-  ota_sha256: 4b11ebf379bbe0669cb1ff541c2cff4f1fec1d5b00ca5ed82a1ac11828b1fbc5
-  incremental_link: https://release.calyxos.org/ota/bangkk/17/bangkk-incremental-260800521-260800550.zip
-  incremental_sha256: 7ccdf0c47210f5a96fa435003a816e7b3b0f2c0cd36b9a40a4b961352bcd269c
-  incremental_old_build: '260800521'
-  date: '2026-11-27'
+  factory_link: https://release.calyxos.org/factory/bangkk/17/bangkk-factory-260800620.zip
+  factory_sha256: c2363e79bea6463b255a566b9aaf1d5f96dfc89e9c5c7125d814edbfd2b0830b
+  ota_link: https://release.calyxos.org/ota/bangkk/17/bangkk-ota_update-260800620.zip
+  ota_sha256: a6342775761f555f1479355344129e037196ae475d7f15d9460d0d3d31509dba
+  incremental_link: https://release.calyxos.org/ota/bangkk/17/bangkk-incremental-260800550-260800620.zip
+  incremental_sha256: a80e3654b7c562a51f5b9ef0eb290d6a9a3e80e1c0c38d41c40681bc739eb0cf
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: moto g34 5G and g45 5G
   brand: motorola
   codename: fogos
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/fogos/17/fogos-factory-260800550.zip
-  factory_sha256: 0473c3ecddc46121d09d6ad0c1497bdcc14cf7ec069ddb8565566c6f2e449c1f
-  ota_link: https://release.calyxos.org/ota/fogos/17/fogos-ota_update-260800550.zip
-  ota_sha256: 1c9925e716e4aba4bb1219fada50c5e2276ee162bad19a14d66ea1ca7565f201
-  incremental_link: https://release.calyxos.org/ota/fogos/17/fogos-incremental-260800521-260800550.zip
-  incremental_sha256: 7240b24ab2bbe246f4ec32c0391c9fce11336984e5346a68be511a01af25ef8c
-  incremental_old_build: '260800521'
-  date: '2026-11-27'
+  factory_link: https://release.calyxos.org/factory/fogos/17/fogos-factory-260800620.zip
+  factory_sha256: f83e8d838a7fb25ea0273c3c0c8b63636125ecbe458d04d0608d5c58a917ff97
+  ota_link: https://release.calyxos.org/ota/fogos/17/fogos-ota_update-260800620.zip
+  ota_sha256: 4721231747e3f9bdadd3b3bbc00f3821890c8fce7344affa459f282c1ab38ee2
+  incremental_link: https://release.calyxos.org/ota/fogos/17/fogos-incremental-260800550-260800620.zip
+  incremental_sha256: 87da20dfebcef5a8799a4f495c14d1249212d8d187d67bc39a7a8ee9616742c9
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: moto g52
   brand: motorola
   codename: rhode
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/rhode/17/rhode-factory-260800550.zip
-  factory_sha256: 4392c96d9170de50ebcca2008d7aa13f12767fe7cf7c7ef239ddd12bf925eb7c
-  ota_link: https://release.calyxos.org/ota/rhode/17/rhode-ota_update-260800550.zip
-  ota_sha256: 23c8bac8bdf18cfed801e415985d95c58341f46391d6f39f5ab2040dfce1b0e5
-  incremental_link: https://release.calyxos.org/ota/rhode/17/rhode-incremental-260800521-260800550.zip
-  incremental_sha256: 6918d97ae35de3d906097c0d958c50820943b1f7ceea58633d055038905c46da
-  incremental_old_build: '260800521'
-  date: '2026-11-27'
+  factory_link: https://release.calyxos.org/factory/rhode/17/rhode-factory-260800620.zip
+  factory_sha256: ab3ed4c7d78aa65d31e479facf084997d361c90c2900ec924af2bc869af35ccd
+  ota_link: https://release.calyxos.org/ota/rhode/17/rhode-ota_update-260800620.zip
+  ota_sha256: fec848d03e40320f0ea895e2bc4670b8026784a262c584c49eea3b5260a5bb58
+  incremental_link: https://release.calyxos.org/ota/rhode/17/rhode-incremental-260800550-260800620.zip
+  incremental_sha256: 43be6489c99f4e686b14f12a49dda9c67b6617345550a45f0c8241ee8f6ca5f0
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: moto g42
   brand: motorola
   codename: hawao
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/hawao/17/hawao-factory-260800550.zip
-  factory_sha256: 1fe7fe13c3c3270c71a5334e6addf9f97b531c76b2bbbd2318a68d5d42370d94
-  ota_link: https://release.calyxos.org/ota/hawao/17/hawao-ota_update-260800550.zip
-  ota_sha256: b3cdaf9daa395cd006bb5d9aec2892b32e5ad3ab3697bcf22ae93faa0342eef9
-  incremental_link: https://release.calyxos.org/ota/hawao/17/hawao-incremental-260800521-260800550.zip
-  incremental_sha256: b081144e286d074395c48bfa2b5a4557ee8c588d168d97cdd9dd796f96904959
-  incremental_old_build: '260800521'
-  date: '2026-11-27'
+  factory_link: https://release.calyxos.org/factory/hawao/17/hawao-factory-260800620.zip
+  factory_sha256: 303356f9bf8adc9fe7c4d57490adf76062c32dd0e3e994f22df02327e1eb25e9
+  ota_link: https://release.calyxos.org/ota/hawao/17/hawao-ota_update-260800620.zip
+  ota_sha256: f8bc4e99a912517b7bc0d94be472e9848dad116640aafeeb9429d0dcda65398f
+  incremental_link: https://release.calyxos.org/ota/hawao/17/hawao-incremental-260800550-260800620.zip
+  incremental_sha256: '00404418622e1e08854abcd40cd123ecc534d4a2b89c5bb349a5a019affb46e6'
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: moto g32
   brand: motorola
   codename: devon
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/devon/17/devon-factory-260800550.zip
-  factory_sha256: '0268ad969d0d695809c606b3a5a0c5f9b1b84529934cf2e860ef747f5d440953'
-  ota_link: https://release.calyxos.org/ota/devon/17/devon-ota_update-260800550.zip
-  ota_sha256: '023150911a875b27202b20e24c2e3338423b8d58a0ee80481dfe7e7bc13a08f7'
-  incremental_link: https://release.calyxos.org/ota/devon/17/devon-incremental-260800521-260800550.zip
-  incremental_sha256: 6018f7a9ee236fd1ecbc5a78025e18f4c563ad8fc2a7a6e7a5aac66df6d06fe7
-  incremental_old_build: '260800521'
-  date: '2026-11-27'
+  factory_link: https://release.calyxos.org/factory/devon/17/devon-factory-260800620.zip
+  factory_sha256: 9c286533f86e3c142c2a812c16d7471fbf57bd77f733074044da306ce1ca9a50
+  ota_link: https://release.calyxos.org/ota/devon/17/devon-ota_update-260800620.zip
+  ota_sha256: 880c38723f586ddd344ff3272a196d28dba1d7d7f8a1af1b097fa6392bc28103
+  incremental_link: https://release.calyxos.org/ota/devon/17/devon-incremental-260800550-260800620.zip
+  incremental_sha256: e35ac3913947aa08ba9e27041bc342f97e9a6f47fbcd11de742e2ebb9c2e4c32
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Pixel 10a
   brand: pixel
   codename: stallion
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/stallion/17/stallion-factory-260800550.zip
-  factory_sha256: af3324b46e8339832bec840166df040138eea1a4e68ee64c3fbd24cfd19fe044
-  ota_link: https://release.calyxos.org/ota/stallion/17/stallion-ota_update-260800550.zip
-  ota_sha256: 8e5d2c467de0e9c7ebcafab03ef4d241da4d90538bf797d1c7b481cdcd00b0f2
-  incremental_link: https://release.calyxos.org/ota/stallion/17/stallion-incremental-260800521-260800550.zip
-  incremental_sha256: 7e107616b96c97eee17c9c6ab7588f949ee0a999c4471b2aba3c57244f1d51d0
-  incremental_old_build: '260800521'
-  date: '2026-11-27'
+  factory_link: https://release.calyxos.org/factory/stallion/17/stallion-factory-260800620.zip
+  factory_sha256: d27423f22e85b7c9bb0d2595fabc96351bbff60dc3932c1b095f3e447c76eb5d
+  ota_link: https://release.calyxos.org/ota/stallion/17/stallion-ota_update-260800620.zip
+  ota_sha256: d6fa52e1d2e92873669d32848f1cc28b93b1f5ff509f37808ecfab5e94a5ab91
+  incremental_link: https://release.calyxos.org/ota/stallion/17/stallion-incremental-260800550-260800620.zip
+  incremental_sha256: 43f9722d2bf21117483a305b11de0dbfe7629d6f9dffe43472fe6a2bc64817e8
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Pixel 9a
   brand: pixel
   codename: tegu
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/tegu/17/tegu-factory-260800550.zip
-  factory_sha256: b81cc943f8d45ce55a8da01841a234bbeba88dad26cade473e07c3f28fb87065
-  ota_link: https://release.calyxos.org/ota/tegu/17/tegu-ota_update-260800550.zip
-  ota_sha256: f9ce81158d87ce9e8af1855b3f09139ed4aebd420be029e98858849b42b46d43
-  incremental_link: https://release.calyxos.org/ota/tegu/17/tegu-incremental-260800521-260800550.zip
-  incremental_sha256: f1d6aadf5434c6d9027b44fd6054f03fa90148dfd2e1db3a80a30f733b4c8e34
-  incremental_old_build: '260800521'
-  date: '2026-11-27'
+  factory_link: https://release.calyxos.org/factory/tegu/17/tegu-factory-260800620.zip
+  factory_sha256: 01af5d90ecf3e623999814dce45f6b1145a4c4e1bdbd8aba42251ebed7702404
+  ota_link: https://release.calyxos.org/ota/tegu/17/tegu-ota_update-260800620.zip
+  ota_sha256: '08ad2ec87a41cd6717714e59e1cb5b5a7ac19823464241f21c8e02f79d27a115'
+  incremental_link: https://release.calyxos.org/ota/tegu/17/tegu-incremental-260800550-260800620.zip
+  incremental_sha256: 625510e0221867e87215932fd351731e408a1d8e6ca8de64f20906bd35809827
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Pixel 9 Pro Fold
   brand: pixel
   codename: comet
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/comet/17/comet-factory-260800550.zip
-  factory_sha256: d9bc33c20960050a5a1ddd47ea5a7954b187e764641877b1fccea1aadb218570
-  ota_link: https://release.calyxos.org/ota/comet/17/comet-ota_update-260800550.zip
-  ota_sha256: 71fdc3e419e713eef26092ab6a5c0ab0207b64c8cbaf28c326def91cc6387464
-  incremental_link: https://release.calyxos.org/ota/comet/17/comet-incremental-260800521-260800550.zip
-  incremental_sha256: 78cf65b4bfca259494d50f6fc96e016f2ebf0b4570d690f6dd7059f155d10e86
-  incremental_old_build: '260800521'
-  date: '2026-11-27'
+  factory_link: https://release.calyxos.org/factory/comet/17/comet-factory-260800620.zip
+  factory_sha256: 7f761d1e8a9eb682c2f07ad0217b6a2da877a435849f470fe8a42e5147f16733
+  ota_link: https://release.calyxos.org/ota/comet/17/comet-ota_update-260800620.zip
+  ota_sha256: 89eff955f1b30b303530a57804f1887bde751c578d5a081677d64f2332925fad
+  incremental_link: https://release.calyxos.org/ota/comet/17/comet-incremental-260800550-260800620.zip
+  incremental_sha256: d918abdeeabdeddeb59d24130c0789975a5987c274d188ab2ef0d6678f1f778f
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Pixel 9 Pro XL
   brand: pixel
   codename: komodo
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/komodo/17/komodo-factory-260800550.zip
-  factory_sha256: 1e23be271948c8448ce12c8884497e77acacaf08fb9fdcd08540c1a3d7310f36
-  ota_link: https://release.calyxos.org/ota/komodo/17/komodo-ota_update-260800550.zip
-  ota_sha256: 52975a23a57ae29fb77337f7bc6901dcbf68b8eae9ebd8058366719b5620dcdb
-  incremental_link: https://release.calyxos.org/ota/komodo/17/komodo-incremental-260800521-260800550.zip
-  incremental_sha256: fe3bdd898e807fc057073419aebcdeefda861178e861b84b2b3af14d40d8b0bd
-  incremental_old_build: '260800521'
-  date: '2026-11-27'
+  factory_link: https://release.calyxos.org/factory/komodo/17/komodo-factory-260800620.zip
+  factory_sha256: ae101fef0ab174f41500fc5aab6cddad2f64d5927faf2315ea2e1206487016fd
+  ota_link: https://release.calyxos.org/ota/komodo/17/komodo-ota_update-260800620.zip
+  ota_sha256: a037ccccb71a0f104927bc89db89b89ab3a2c071035cac3dd53db7ed5ca0f773
+  incremental_link: https://release.calyxos.org/ota/komodo/17/komodo-incremental-260800550-260800620.zip
+  incremental_sha256: d8a7e20717900f124ee45dd040c90aa36084ccea7390f74238288cb292c31065
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Pixel 9 Pro
   brand: pixel
   codename: caiman
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/caiman/17/caiman-factory-260800550.zip
-  factory_sha256: c5cfc1b2db870bd2a2782e1c581ecb19f9a0e0ac3616b14e3e79b72541e08feb
-  ota_link: https://release.calyxos.org/ota/caiman/17/caiman-ota_update-260800550.zip
-  ota_sha256: a1d1c777d4e5fa4a012557767c681edb6711d701107fe008117e1863f7842007
-  incremental_link: https://release.calyxos.org/ota/caiman/17/caiman-incremental-260800521-260800550.zip
-  incremental_sha256: 99cd10e555cb9b24c4702460f39b678a0355dbde1803296c593739d98daf1c4b
-  incremental_old_build: '260800521'
-  date: '2026-11-27'
+  factory_link: https://release.calyxos.org/factory/caiman/17/caiman-factory-260800620.zip
+  factory_sha256: f1a5520906bb23cf4180fc920ebb4fae5592fe0df0d9513a8a8d45ba608cb6b0
+  ota_link: https://release.calyxos.org/ota/caiman/17/caiman-ota_update-260800620.zip
+  ota_sha256: cbebe358fe3fdc40cb004a696f8769934a306b0e310cffdad41523825ea31a99
+  incremental_link: https://release.calyxos.org/ota/caiman/17/caiman-incremental-260800550-260800620.zip
+  incremental_sha256: 504de3b6ea57e74281b056c1c6ab6a4f18137fa0cf769549269f53924e9386ff
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Pixel 9
   brand: pixel
   codename: tokay
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/tokay/17/tokay-factory-260800550.zip
-  factory_sha256: 595c417e6e0df11baaa7eb3351cdb9b0f6d3cc6ec444c69609ccc29f24c58d13
-  ota_link: https://release.calyxos.org/ota/tokay/17/tokay-ota_update-260800550.zip
-  ota_sha256: 15dd7124bd95118a955bfbf4f1d7b7118a9667a25be82f04aa72ba0057ac3e6e
-  incremental_link: https://release.calyxos.org/ota/tokay/17/tokay-incremental-260800521-260800550.zip
-  incremental_sha256: b193e5c0dd54976b7757640557aeca10d048520caf15da7637b6810496c28aa8
-  incremental_old_build: '260800521'
-  date: '2026-11-27'
+  factory_link: https://release.calyxos.org/factory/tokay/17/tokay-factory-260800620.zip
+  factory_sha256: 7c284782bed1f50540e54b9ea9e0cfa5fd7a829842d892feac34dcbed6a41164
+  ota_link: https://release.calyxos.org/ota/tokay/17/tokay-ota_update-260800620.zip
+  ota_sha256: 1c6990fb5a2be3f0faf3c656330a3d43aaeff2257e49cbbd33bb11d5e2d762a4
+  incremental_link: https://release.calyxos.org/ota/tokay/17/tokay-incremental-260800550-260800620.zip
+  incremental_sha256: d14e62ae0750f37cad8886bb880db71e9b4d9f91d364234f15f7e2be46bc2f9a
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Pixel 8a
   brand: pixel
   codename: akita
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/akita/17/akita-factory-260800550.zip
-  factory_sha256: 9cbad989c798bfaabb8e65a742e6906bb5315a7b21b2551dc5acb3429b17c519
-  ota_link: https://release.calyxos.org/ota/akita/17/akita-ota_update-260800550.zip
-  ota_sha256: '09098ed9be5a2a1e69f64a7fca1e36e8a04bf028ab940d8a4442a2c721087928'
-  incremental_link: https://release.calyxos.org/ota/akita/17/akita-incremental-260800521-260800550.zip
-  incremental_sha256: df280e41774c20f213c76ac53448a98842bfbbbe98251a1353b7f5c80d8d838c
-  incremental_old_build: '260800521'
-  date: '2026-11-28'
+  factory_link: https://release.calyxos.org/factory/akita/17/akita-factory-260800620.zip
+  factory_sha256: e961c0e3209e7517893e14a280649b3d7b6b8ead04990cef2ceaf121d9a2f20c
+  ota_link: https://release.calyxos.org/ota/akita/17/akita-ota_update-260800620.zip
+  ota_sha256: c04f68e2dfc242c5bdcd8c55882385576622901246b2021c672f3bc6ed4e1fef
+  incremental_link: https://release.calyxos.org/ota/akita/17/akita-incremental-260800550-260800620.zip
+  incremental_sha256: 9078c25da4970242c54633e28c66e12c1327da66d6440d3bf3260c7683d093b7
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Pixel 8 Pro
   brand: pixel
   codename: husky
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/husky/17/husky-factory-260800550.zip
-  factory_sha256: b97186e7accf71aa30ba879c3cb76ae9f2dae25a277153e1dc6705febdb55e07
-  ota_link: https://release.calyxos.org/ota/husky/17/husky-ota_update-260800550.zip
-  ota_sha256: 94cc8e20803d05edd1165d2b472e524c49448bf886b97a64a04d9f92bcd19772
-  incremental_link: https://release.calyxos.org/ota/husky/17/husky-incremental-260800521-260800550.zip
-  incremental_sha256: 8f632e62bf3ba070975b95379ca00f2ce4a61d013c224ab8c8d57efcb19d2161
-  incremental_old_build: '260800521'
-  date: '2026-11-28'
+  factory_link: https://release.calyxos.org/factory/husky/17/husky-factory-260800620.zip
+  factory_sha256: 2594cab7b8baafa49a8d95ae714f9678cad9aaad2330c5d4995a9857acb48a42
+  ota_link: https://release.calyxos.org/ota/husky/17/husky-ota_update-260800620.zip
+  ota_sha256: 2c9e80e5d8a00427bf5b099418f428579e31edcc2d71f2d66b6a39b110a8c480
+  incremental_link: https://release.calyxos.org/ota/husky/17/husky-incremental-260800550-260800620.zip
+  incremental_sha256: fea91c76b8b48076b7e9eac007a74f3180364d72f38e4d51cdedb25a4067254f
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Pixel 8
   brand: pixel
   codename: shiba
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/shiba/17/shiba-factory-260800550.zip
-  factory_sha256: 6051f6be2b10d68519ecd5943f70e8299f999ab11302f537b2da4a5ac49787d7
-  ota_link: https://release.calyxos.org/ota/shiba/17/shiba-ota_update-260800550.zip
-  ota_sha256: ae00084e2e204fd72a81dff21dbecb9a35651eec17f1c2a42279fd61ec52536d
-  incremental_link: https://release.calyxos.org/ota/shiba/17/shiba-incremental-260800521-260800550.zip
-  incremental_sha256: 869b471676ad9c8ab01b609a3650e4b4a830264ab1a2cc91825b8c88180f7912
-  incremental_old_build: '260800521'
-  date: '2026-11-28'
+  factory_link: https://release.calyxos.org/factory/shiba/17/shiba-factory-260800620.zip
+  factory_sha256: e27b42d230ded8d02d491862302dc484caf5e04441b79094c10135092b48b46d
+  ota_link: https://release.calyxos.org/ota/shiba/17/shiba-ota_update-260800620.zip
+  ota_sha256: d1fa6b1689fdc4b22e5f590ffc1a74bc90018b6f2efa2f9996e789b5791c6b61
+  incremental_link: https://release.calyxos.org/ota/shiba/17/shiba-incremental-260800550-260800620.zip
+  incremental_sha256: 325aa0a171855290f80a88e5d8634c1027f456ab085ccd10bdae8e43a661071b
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Pixel Fold
   brand: pixel
   codename: felix
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/felix/17/felix-factory-260800550.zip
-  factory_sha256: 11a173454a4005db97e91e1d7c985a58d61e23feceb78cf8b6af1087ab32dde7
-  ota_link: https://release.calyxos.org/ota/felix/17/felix-ota_update-260800550.zip
-  ota_sha256: 71cc95f63a941081a6b48cabc755ad5621b09a7bedf1cc9ccf019d809fffb80b
-  incremental_link: https://release.calyxos.org/ota/felix/17/felix-incremental-260800521-260800550.zip
-  incremental_sha256: cd94792303198fd73dd24cb3241c359a1f90fd8c0e7420b81f87c2ab81b85f13
-  incremental_old_build: '260800521'
-  date: '2026-11-28'
+  factory_link: https://release.calyxos.org/factory/felix/17/felix-factory-260800620.zip
+  factory_sha256: e7532259582da70725e1309fafdd6ccd1cfa1a5dacf0e187cb2524de759dabc3
+  ota_link: https://release.calyxos.org/ota/felix/17/felix-ota_update-260800620.zip
+  ota_sha256: c80515d43155d3285f18e45617607d9bda1ab4f775f71a56e252de6d6166b923
+  incremental_link: https://release.calyxos.org/ota/felix/17/felix-incremental-260800550-260800620.zip
+  incremental_sha256: 592e646a9b7ff86e28bc76cf1e171be22524a7dc6eb3d8f267acc5e76bf87ce7
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Pixel Tablet
   brand: pixel
   codename: tangorpro
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/tangorpro/17/tangorpro-factory-260800550.zip
-  factory_sha256: cf6b0088b1628e6beed8a35d10ba5e9468d042ac3254e5801c81ceae8e396a28
-  ota_link: https://release.calyxos.org/ota/tangorpro/17/tangorpro-ota_update-260800550.zip
-  ota_sha256: b0fcd1da1eb0989ef0db246cc12e41fb7a4be8a49aa0251d50294506c01ecc40
-  incremental_link: https://release.calyxos.org/ota/tangorpro/17/tangorpro-incremental-260800521-260800550.zip
-  incremental_sha256: 4c1cfd33221aa84db53969eaefd372b9ebe9f47900f08f7465237b7dae5c5b98
-  incremental_old_build: '260800521'
-  date: '2026-11-28'
+  factory_link: https://release.calyxos.org/factory/tangorpro/17/tangorpro-factory-260800620.zip
+  factory_sha256: 76d3bf090720cbf830f8db0269983cb3b4e342b94080011f1ac23d7c6eb6d171
+  ota_link: https://release.calyxos.org/ota/tangorpro/17/tangorpro-ota_update-260800620.zip
+  ota_sha256: 0a3c4dcda097cec54c8bbfb83b72e28405a8726d717adb4d033c4f620b39eb1e
+  incremental_link: https://release.calyxos.org/ota/tangorpro/17/tangorpro-incremental-260800550-260800620.zip
+  incremental_sha256: 92b3e95ea817a6e07053516e8de4a496e5188d402ec678b7341c4c7c4cfad2b8
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Pixel 7a
   brand: pixel
   codename: lynx
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/lynx/17/lynx-factory-260800550.zip
-  factory_sha256: a4d22ab50d606c7e9bd6afae1b6f489063e89c27e4f81a8a98c0a9169ddfbf7d
-  ota_link: https://release.calyxos.org/ota/lynx/17/lynx-ota_update-260800550.zip
-  ota_sha256: e95924ae528a3c0c5b542c749c17042f88236aec27fb62ab2de020c10eb4cea6
-  incremental_link: https://release.calyxos.org/ota/lynx/17/lynx-incremental-260800521-260800550.zip
-  incremental_sha256: 7cde2567d974921ba5d7b4e0e3393de5c9b6c4788ccc4ed91dc4cd3f6491e9ea
-  incremental_old_build: '260800521'
-  date: '2026-11-28'
+  factory_link: https://release.calyxos.org/factory/lynx/17/lynx-factory-260800620.zip
+  factory_sha256: f1da18013f1d9d531fdf2cd65f7c3ab18aa207eff86037f12f0926c767f78042
+  ota_link: https://release.calyxos.org/ota/lynx/17/lynx-ota_update-260800620.zip
+  ota_sha256: c1643daed9e7c8a07a4a35bf64ad587fdfcd7dcdcaafc8628bdcab2e46612271
+  incremental_link: https://release.calyxos.org/ota/lynx/17/lynx-incremental-260800550-260800620.zip
+  incremental_sha256: 72381ad3f095512a4bea9277f4bdde70dabe2fd5eb4d8468c5db6b0f62de1802
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Pixel 7 Pro
   brand: pixel
   codename: cheetah
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/cheetah/17/cheetah-factory-260800550.zip
-  factory_sha256: '0964cce5d0c996235b8698fde1447883a1aea02608b082780eb3e7723840a788'
-  ota_link: https://release.calyxos.org/ota/cheetah/17/cheetah-ota_update-260800550.zip
-  ota_sha256: 4c5b8bc3d6ba39e6de315cadbde4258abe5074833e650dae3f9a03c9181ade22
-  incremental_link: https://release.calyxos.org/ota/cheetah/17/cheetah-incremental-260800521-260800550.zip
-  incremental_sha256: 3730d666f49e72f6d90209287d2bda769e3af19863bf14e1bd7ab62db94d0d5d
-  incremental_old_build: '260800521'
-  date: '2026-11-28'
+  factory_link: https://release.calyxos.org/factory/cheetah/17/cheetah-factory-260800620.zip
+  factory_sha256: 4327e36528051be096a822b9306e6c47ea037df8d76e2660acb4d8a42268855d
+  ota_link: https://release.calyxos.org/ota/cheetah/17/cheetah-ota_update-260800620.zip
+  ota_sha256: 833ff03e8eef7d7830f553742c69399889005c5bd6443df076c225631f743ba0
+  incremental_link: https://release.calyxos.org/ota/cheetah/17/cheetah-incremental-260800550-260800620.zip
+  incremental_sha256: 8791d372ec4b075c1105c0b818297ac95f7f1387e7fe5cfeda61ce1ac090d9a3
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Pixel 7
   brand: pixel
   codename: panther
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/panther/17/panther-factory-260800550.zip
-  factory_sha256: 15170d23a9e1e9aae9be7422de84a90fcdb9971829943e14f95ee0a11586bf87
-  ota_link: https://release.calyxos.org/ota/panther/17/panther-ota_update-260800550.zip
-  ota_sha256: fc2f289c85a4061342f9b8f32bcb76cce809bcb6248775641a36c4eaca1f235e
-  incremental_link: https://release.calyxos.org/ota/panther/17/panther-incremental-260800521-260800550.zip
-  incremental_sha256: ad1d15ae38bd68f0540a44e32ba065146687676d345b0d36f5b189b293bfb529
-  incremental_old_build: '260800521'
-  date: '2026-11-28'
+  factory_link: https://release.calyxos.org/factory/panther/17/panther-factory-260800620.zip
+  factory_sha256: eeb80889801de64683564905dfcf208009e6761b88461f461f1829dc6cb81746
+  ota_link: https://release.calyxos.org/ota/panther/17/panther-ota_update-260800620.zip
+  ota_sha256: 2f678d37fc9ba1ce7196ddc6ea70f1713ddf0f44c88eba2cf6315031963b2a95
+  incremental_link: https://release.calyxos.org/ota/panther/17/panther-incremental-260800550-260800620.zip
+  incremental_sha256: 21b93b108b44d8a7677da124a07091c6abded8c80b75f3ea39ba8111898cc743
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Pixel 6a
   brand: pixel
   codename: bluejay
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/bluejay/17/bluejay-factory-260800550.zip
-  factory_sha256: d46ab33d9cec2cdbb75467e4e97661142e5d7c5ea8e83bba17d7398a8d38078f
-  ota_link: https://release.calyxos.org/ota/bluejay/17/bluejay-ota_update-260800550.zip
-  ota_sha256: 84f4adc57e25331b3a63bf85d9ba9c725a6142850357cb15f1385464df24ebbd
-  incremental_link: https://release.calyxos.org/ota/bluejay/17/bluejay-incremental-260800521-260800550.zip
-  incremental_sha256: 15c804922bb135e9df12ed0bcb610f2b9a84315f41628dac52d2888bfdd1637d
-  incremental_old_build: '260800521'
-  date: '2026-11-28'
+  factory_link: https://release.calyxos.org/factory/bluejay/17/bluejay-factory-260800620.zip
+  factory_sha256: 3c45ce124897f1d6488ceb55cbea971882e37982fac64b5873f74680e5c1188e
+  ota_link: https://release.calyxos.org/ota/bluejay/17/bluejay-ota_update-260800620.zip
+  ota_sha256: 280c92ac832193aebf3ca1140d62faafee5087de5778de978acfeb94ad5fe291
+  incremental_link: https://release.calyxos.org/ota/bluejay/17/bluejay-incremental-260800550-260800620.zip
+  incremental_sha256: '08d7da97f25913d796efae19a1aeda37a0ba5ef0a1af3f586c905f38c7bb089a'
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Pixel 6 Pro
   brand: pixel
   codename: raven
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/raven/17/raven-factory-260800550.zip
-  factory_sha256: 46d0233ff1f426228b81788eaa3310db8fdaaed90b9edc0319cfcd9e98c47edb
-  ota_link: https://release.calyxos.org/ota/raven/17/raven-ota_update-260800550.zip
-  ota_sha256: 868ad7c6c9c97f438439d2633694194c948d69b2b06bab3934fdf3c2f310a069
-  incremental_link: https://release.calyxos.org/ota/raven/17/raven-incremental-260800521-260800550.zip
-  incremental_sha256: 03a2a060410d87ba294d7f24046a05450f0dd5ebe8c351b81e445ed21a16b129
-  incremental_old_build: '260800521'
-  date: '2026-11-28'
+  factory_link: https://release.calyxos.org/factory/raven/17/raven-factory-260800620.zip
+  factory_sha256: a0620d585cf114e4513174ad2556cd81e1ecb6e7bf300250c148964165e1b6db
+  ota_link: https://release.calyxos.org/ota/raven/17/raven-ota_update-260800620.zip
+  ota_sha256: 8e608acb5a5a8c7d0a169ead5b7f015a224a748757e6f734a42dcf8b162615fd
+  incremental_link: https://release.calyxos.org/ota/raven/17/raven-incremental-260800550-260800620.zip
+  incremental_sha256: 366c678266b010e40e64dc04ffc70920783d22564e173ee948ae6f59efcd6c96
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Pixel 6
   brand: pixel
   codename: oriole
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/oriole/17/oriole-factory-260800550.zip
-  factory_sha256: 615c7359fe6f3fbd0db6270e81726ecee453bf4a7eea03ed0d53b5735aba4eb0
-  ota_link: https://release.calyxos.org/ota/oriole/17/oriole-ota_update-260800550.zip
-  ota_sha256: be007daab04bb263687c4aa13dfbb96f356bbfc74849db6b576b5e4adfffb45a
-  incremental_link: https://release.calyxos.org/ota/oriole/17/oriole-incremental-260800521-260800550.zip
-  incremental_sha256: bd0036cf62a5c36b3fcb20021798d9497d2b58fd8ef605b5abf773652009359f
-  incremental_old_build: '260800521'
-  date: '2026-11-28'
+  factory_link: https://release.calyxos.org/factory/oriole/17/oriole-factory-260800620.zip
+  factory_sha256: 3faba9e02d351ce277a9156c1082f5444153bc6bcb4771055d897166d67f3071
+  ota_link: https://release.calyxos.org/ota/oriole/17/oriole-ota_update-260800620.zip
+  ota_sha256: 02d014b03595ed8ebd5b59072744b0caf5092f3111911cec73b9d6f800014597
+  incremental_link: https://release.calyxos.org/ota/oriole/17/oriole-incremental-260800550-260800620.zip
+  incremental_sha256: 5703967f966e343cdfbb43f8c8ba55bc83aa7a2147504d9bacc4a0ebe5367ca0
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: SHIFTphone 8
   brand: shift
   codename: otter
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/otter/17/otter-factory-260800550.zip
-  factory_sha256: 1fb686ed31d4fc8ebdd5e3dcc53036e75044049d8fdaadaa6ef66cfdb761bc01
-  ota_link: https://release.calyxos.org/ota/otter/17/otter-ota_update-260800550.zip
-  ota_sha256: 8eb1a2bab199352f27beadc0f4cfbccc70abca2c302193a9992c55d4f49c4cd8
-  incremental_link: https://release.calyxos.org/ota/otter/17/otter-incremental-260800521-260800550.zip
-  incremental_sha256: fb20cf6cf93554c8124a198019fd2b867e6c7a4020c0257a3d9f928d62661e61
-  incremental_old_build: '260800521'
-  date: '2026-11-28'
+  factory_link: https://release.calyxos.org/factory/otter/17/otter-factory-260800620.zip
+  factory_sha256: 96f6383e4895defc14c6cdab6b1dbff8122d1a9295031f54364e529258f1889e
+  ota_link: https://release.calyxos.org/ota/otter/17/otter-ota_update-260800620.zip
+  ota_sha256: 39f994cb13b7393eee821f638c0a3d45be2bb69df86e321ea8d85b8849cf96eb
+  incremental_link: https://release.calyxos.org/ota/otter/17/otter-incremental-260800550-260800620.zip
+  incremental_sha256: d8a8c608dfac2abf8b493be365cead9cd3364c675a366dae19d01ed36d265986
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Pixel 5a (5G)
   brand: pixel
   codename: barbet
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/barbet/17/barbet-factory-260800550.zip
-  factory_sha256: a2d43654cc8c092d9ff8b639415ccf3c130994cf02db3ce2f26576647455679c
-  ota_link: https://release.calyxos.org/ota/barbet/17/barbet-ota_update-260800550.zip
-  ota_sha256: 2b4baa2bb4f7bba7bbf6fe886059ff07f7c1112d4a6532d1b2eae7ee367a69ec
-  incremental_link: https://release.calyxos.org/ota/barbet/17/barbet-incremental-260800521-260800550.zip
-  incremental_sha256: ffc8da8bc1fa46d5e498d06938606e0b04a4ceeaf9fe45537139628ca526ada7
-  incremental_old_build: '260800521'
-  date: '2026-11-28'
+  factory_link: https://release.calyxos.org/factory/barbet/17/barbet-factory-260800620.zip
+  factory_sha256: f01e63b9aef33ff315fb508c2a65518700b3b81313e70aed5d81eff8e424e7ad
+  ota_link: https://release.calyxos.org/ota/barbet/17/barbet-ota_update-260800620.zip
+  ota_sha256: 82a02dbfcbf0f0aed28bd3d8d39504d04472cb6e213842f6dfda74c4865d22c5
+  incremental_link: https://release.calyxos.org/ota/barbet/17/barbet-incremental-260800550-260800620.zip
+  incremental_sha256: e9e1c6de10459f39a62c5e9cd199335dfd54c15d344f3fd300fc5305627bba13
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Pixel 4a (5G)
   brand: pixel
   codename: bramble
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/bramble/17/bramble-factory-260800550.zip
-  factory_sha256: 47bc17906fdf99d4c64dd55dba60ff0715a73e08defd455412f710da31837858
-  ota_link: https://release.calyxos.org/ota/bramble/17/bramble-ota_update-260800550.zip
-  ota_sha256: dc1b9602b1415a180d30c8a80da97815a604f47c18df07878785fa1b23b71619
-  incremental_link: https://release.calyxos.org/ota/bramble/17/bramble-incremental-260800521-260800550.zip
-  incremental_sha256: d347b1ecd033e179ceb0829188dca407d7d8f30a6c41e76234c2360f73cd991b
-  incremental_old_build: '260800521'
-  date: '2026-11-28'
+  factory_link: https://release.calyxos.org/factory/bramble/17/bramble-factory-260800620.zip
+  factory_sha256: 52dedebe2005a66f7a1652b7cc5c4774b1a94bcb795315a9e2f2b2320c188962
+  ota_link: https://release.calyxos.org/ota/bramble/17/bramble-ota_update-260800620.zip
+  ota_sha256: 1b89a6e90ac1f6327a30ea4699da36e14c75de2377729e4a717d898c434b41da
+  incremental_link: https://release.calyxos.org/ota/bramble/17/bramble-incremental-260800550-260800620.zip
+  incremental_sha256: c4031540e701a25437c20f5ebcecc2f6db50c742ad84af0ace1bfb8c820fce72
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 - name: Pixel 5
   brand: pixel
   codename: redfin
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/redfin/17/redfin-factory-260800550.zip
-  factory_sha256: 00e834282d618802fa613c4ca486e35f977b8416223c5b3e283918369ea19cf9
-  ota_link: https://release.calyxos.org/ota/redfin/17/redfin-ota_update-260800550.zip
-  ota_sha256: 2326ba33f03f59b65108995054667d982ffec87681edcd146187c211519ef39b
-  incremental_link: https://release.calyxos.org/ota/redfin/17/redfin-incremental-260800521-260800550.zip
-  incremental_sha256: 155cbd13d15152a1915a583ab754e9c1918fe82b23ed288c35396e64754f31ee
-  incremental_old_build: '260800521'
-  date: '2026-11-28'
+  factory_link: https://release.calyxos.org/factory/redfin/17/redfin-factory-260800620.zip
+  factory_sha256: e522d94f1cfdc05ed3a4fc30181c0fbd43a8b9b1c269797b91f315f32ca835fa
+  ota_link: https://release.calyxos.org/ota/redfin/17/redfin-ota_update-260800620.zip
+  ota_sha256: 186b348e203fd7dbfcb6f4dd1dc5a763c8881ebbb86f5bb80a5f3f862b8bdc47
+  incremental_link: https://release.calyxos.org/ota/redfin/17/redfin-incremental-260800550-260800620.zip
+  incremental_sha256: 94bc7a6ef46bcb12e08e091a33355f26e240c6ac8feedaf38cf8c710ee5503c8
+  incremental_old_build: '260800550'
+  date: '2026-12-08'
 beta:
 - name: The Fairphone (Gen. 6)
   brand: fairphone
   codename: FP6
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/FP6/17/FP6-factory-260800550.zip
-  factory_sha256: 2c638de0458403750bad1ea6a3c36c411d616edebf42d7ec3857c9b084061327
-  ota_link: https://release.calyxos.org/ota/FP6/17/FP6-ota_update-260800550.zip
-  ota_sha256: 12c8116e7fcfa2fbad603bc893fdc3422ab24fd5e295916b0b1305d9e1a64f81
+  factory_link: https://release.calyxos.org/factory/FP6/17/FP6-factory-260800620.zip
+  factory_sha256: 07b87704ef8b1857e48661b3358c3969969e101e24e660ce165d819d351fd110
+  ota_link: https://release.calyxos.org/ota/FP6/17/FP6-ota_update-260800620.zip
+  ota_sha256: e9a6f28c524cce3d1fb496d5ffe66753db86c3c96c14b928f39225f587e58867
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Fairphone 5
   brand: fairphone
   codename: FP5
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/FP5/17/FP5-factory-260800550.zip
-  factory_sha256: 5f7e688bf843bf40b436ea52cf3d26b7f69d90e0829cd6215eff2051dc2573dc
-  ota_link: https://release.calyxos.org/ota/FP5/17/FP5-ota_update-260800550.zip
-  ota_sha256: b1033c1fa15e092b11724051d243dbf3cca9c2ef774f38c78c972a426acd3a4f
+  factory_link: https://release.calyxos.org/factory/FP5/17/FP5-factory-260800620.zip
+  factory_sha256: 9d07b9dee853bb7273ad368b80faebba4cf8935f3cffd4462980555e8c083128
+  ota_link: https://release.calyxos.org/ota/FP5/17/FP5-ota_update-260800620.zip
+  ota_sha256: 3d8cc93874e36bd406cc3caf509e8a37a19cbdc2e9dd6c450bccc98a0acb934b
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Fairphone 4
   brand: fairphone
   codename: FP4
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/FP4/17/FP4-factory-260800550.zip
-  factory_sha256: e3b6dee66f050b6a41d7cefaa11d38d794ce948a311408562ed37a8738dcb482
-  ota_link: https://release.calyxos.org/ota/FP4/17/FP4-ota_update-260800550.zip
-  ota_sha256: 675aa0d21d8a09b1382ef63bb418914c0be9f8d014963b68f88f64a3b62a03bc
+  factory_link: https://release.calyxos.org/factory/FP4/17/FP4-factory-260800620.zip
+  factory_sha256: 1976c3d3fe09e7798517b8689813b5603bb84297902264c90710cf3cb25276fe
+  ota_link: https://release.calyxos.org/ota/FP4/17/FP4-ota_update-260800620.zip
+  ota_sha256: b0168b1eca5318ad2323d7b6794ef80f33bb7669382a709f5f83168fdf5239ff
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: moto g 5G - 2024
   brand: motorola
   codename: fogo
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/fogo/17/fogo-factory-260800550.zip
-  factory_sha256: 3a84ee13018ebc8d9562fb86fe7286b405228b4388f7e0eb3be0a636a8553d42
-  ota_link: https://release.calyxos.org/ota/fogo/17/fogo-ota_update-260800550.zip
-  ota_sha256: ce92fcab573a403fce7e1b8d266f3a8affdc414f8c1402a985db688404bec3ff
+  factory_link: https://release.calyxos.org/factory/fogo/17/fogo-factory-260800620.zip
+  factory_sha256: 0bfe84d60383900c4cff6b22a1a87930fa700160a1f5c0494af80678ca46da1f
+  ota_link: https://release.calyxos.org/ota/fogo/17/fogo-ota_update-260800620.zip
+  ota_sha256: b2c566c921ac94300958ff1c8d9c923157adf393c8ba5961a29af59fad57e217
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: moto g84 5G
   brand: motorola
   codename: bangkk
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/bangkk/17/bangkk-factory-260800550.zip
-  factory_sha256: 52f32627176f7c000e8c60bc74c2244476dc92533d894b180cf7c58336761e7e
-  ota_link: https://release.calyxos.org/ota/bangkk/17/bangkk-ota_update-260800550.zip
-  ota_sha256: 4b11ebf379bbe0669cb1ff541c2cff4f1fec1d5b00ca5ed82a1ac11828b1fbc5
+  factory_link: https://release.calyxos.org/factory/bangkk/17/bangkk-factory-260800620.zip
+  factory_sha256: c2363e79bea6463b255a566b9aaf1d5f96dfc89e9c5c7125d814edbfd2b0830b
+  ota_link: https://release.calyxos.org/ota/bangkk/17/bangkk-ota_update-260800620.zip
+  ota_sha256: a6342775761f555f1479355344129e037196ae475d7f15d9460d0d3d31509dba
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: moto g34 5G and g45 5G
   brand: motorola
   codename: fogos
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/fogos/17/fogos-factory-260800550.zip
-  factory_sha256: 0473c3ecddc46121d09d6ad0c1497bdcc14cf7ec069ddb8565566c6f2e449c1f
-  ota_link: https://release.calyxos.org/ota/fogos/17/fogos-ota_update-260800550.zip
-  ota_sha256: 1c9925e716e4aba4bb1219fada50c5e2276ee162bad19a14d66ea1ca7565f201
+  factory_link: https://release.calyxos.org/factory/fogos/17/fogos-factory-260800620.zip
+  factory_sha256: f83e8d838a7fb25ea0273c3c0c8b63636125ecbe458d04d0608d5c58a917ff97
+  ota_link: https://release.calyxos.org/ota/fogos/17/fogos-ota_update-260800620.zip
+  ota_sha256: 4721231747e3f9bdadd3b3bbc00f3821890c8fce7344affa459f282c1ab38ee2
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: moto g52
   brand: motorola
   codename: rhode
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/rhode/17/rhode-factory-260800550.zip
-  factory_sha256: 4392c96d9170de50ebcca2008d7aa13f12767fe7cf7c7ef239ddd12bf925eb7c
-  ota_link: https://release.calyxos.org/ota/rhode/17/rhode-ota_update-260800550.zip
-  ota_sha256: 23c8bac8bdf18cfed801e415985d95c58341f46391d6f39f5ab2040dfce1b0e5
+  factory_link: https://release.calyxos.org/factory/rhode/17/rhode-factory-260800620.zip
+  factory_sha256: ab3ed4c7d78aa65d31e479facf084997d361c90c2900ec924af2bc869af35ccd
+  ota_link: https://release.calyxos.org/ota/rhode/17/rhode-ota_update-260800620.zip
+  ota_sha256: fec848d03e40320f0ea895e2bc4670b8026784a262c584c49eea3b5260a5bb58
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: moto g42
   brand: motorola
   codename: hawao
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/hawao/17/hawao-factory-260800550.zip
-  factory_sha256: 1fe7fe13c3c3270c71a5334e6addf9f97b531c76b2bbbd2318a68d5d42370d94
-  ota_link: https://release.calyxos.org/ota/hawao/17/hawao-ota_update-260800550.zip
-  ota_sha256: b3cdaf9daa395cd006bb5d9aec2892b32e5ad3ab3697bcf22ae93faa0342eef9
+  factory_link: https://release.calyxos.org/factory/hawao/17/hawao-factory-260800620.zip
+  factory_sha256: 303356f9bf8adc9fe7c4d57490adf76062c32dd0e3e994f22df02327e1eb25e9
+  ota_link: https://release.calyxos.org/ota/hawao/17/hawao-ota_update-260800620.zip
+  ota_sha256: f8bc4e99a912517b7bc0d94be472e9848dad116640aafeeb9429d0dcda65398f
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: moto g32
   brand: motorola
   codename: devon
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/devon/17/devon-factory-260800550.zip
-  factory_sha256: '0268ad969d0d695809c606b3a5a0c5f9b1b84529934cf2e860ef747f5d440953'
-  ota_link: https://release.calyxos.org/ota/devon/17/devon-ota_update-260800550.zip
-  ota_sha256: '023150911a875b27202b20e24c2e3338423b8d58a0ee80481dfe7e7bc13a08f7'
+  factory_link: https://release.calyxos.org/factory/devon/17/devon-factory-260800620.zip
+  factory_sha256: 9c286533f86e3c142c2a812c16d7471fbf57bd77f733074044da306ce1ca9a50
+  ota_link: https://release.calyxos.org/ota/devon/17/devon-ota_update-260800620.zip
+  ota_sha256: 880c38723f586ddd344ff3272a196d28dba1d7d7f8a1af1b097fa6392bc28103
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Pixel 10a
   brand: pixel
   codename: stallion
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/stallion/17/stallion-factory-260800550.zip
-  factory_sha256: af3324b46e8339832bec840166df040138eea1a4e68ee64c3fbd24cfd19fe044
-  ota_link: https://release.calyxos.org/ota/stallion/17/stallion-ota_update-260800550.zip
-  ota_sha256: 8e5d2c467de0e9c7ebcafab03ef4d241da4d90538bf797d1c7b481cdcd00b0f2
+  factory_link: https://release.calyxos.org/factory/stallion/17/stallion-factory-260800620.zip
+  factory_sha256: d27423f22e85b7c9bb0d2595fabc96351bbff60dc3932c1b095f3e447c76eb5d
+  ota_link: https://release.calyxos.org/ota/stallion/17/stallion-ota_update-260800620.zip
+  ota_sha256: d6fa52e1d2e92873669d32848f1cc28b93b1f5ff509f37808ecfab5e94a5ab91
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Pixel 9a
   brand: pixel
   codename: tegu
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/tegu/17/tegu-factory-260800550.zip
-  factory_sha256: b81cc943f8d45ce55a8da01841a234bbeba88dad26cade473e07c3f28fb87065
-  ota_link: https://release.calyxos.org/ota/tegu/17/tegu-ota_update-260800550.zip
-  ota_sha256: f9ce81158d87ce9e8af1855b3f09139ed4aebd420be029e98858849b42b46d43
+  factory_link: https://release.calyxos.org/factory/tegu/17/tegu-factory-260800620.zip
+  factory_sha256: 01af5d90ecf3e623999814dce45f6b1145a4c4e1bdbd8aba42251ebed7702404
+  ota_link: https://release.calyxos.org/ota/tegu/17/tegu-ota_update-260800620.zip
+  ota_sha256: '08ad2ec87a41cd6717714e59e1cb5b5a7ac19823464241f21c8e02f79d27a115'
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Pixel 9 Pro Fold
   brand: pixel
   codename: comet
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/comet/17/comet-factory-260800550.zip
-  factory_sha256: d9bc33c20960050a5a1ddd47ea5a7954b187e764641877b1fccea1aadb218570
-  ota_link: https://release.calyxos.org/ota/comet/17/comet-ota_update-260800550.zip
-  ota_sha256: 71fdc3e419e713eef26092ab6a5c0ab0207b64c8cbaf28c326def91cc6387464
+  factory_link: https://release.calyxos.org/factory/comet/17/comet-factory-260800620.zip
+  factory_sha256: 7f761d1e8a9eb682c2f07ad0217b6a2da877a435849f470fe8a42e5147f16733
+  ota_link: https://release.calyxos.org/ota/comet/17/comet-ota_update-260800620.zip
+  ota_sha256: 89eff955f1b30b303530a57804f1887bde751c578d5a081677d64f2332925fad
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Pixel 9 Pro XL
   brand: pixel
   codename: komodo
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/komodo/17/komodo-factory-260800550.zip
-  factory_sha256: 1e23be271948c8448ce12c8884497e77acacaf08fb9fdcd08540c1a3d7310f36
-  ota_link: https://release.calyxos.org/ota/komodo/17/komodo-ota_update-260800550.zip
-  ota_sha256: 52975a23a57ae29fb77337f7bc6901dcbf68b8eae9ebd8058366719b5620dcdb
+  factory_link: https://release.calyxos.org/factory/komodo/17/komodo-factory-260800620.zip
+  factory_sha256: ae101fef0ab174f41500fc5aab6cddad2f64d5927faf2315ea2e1206487016fd
+  ota_link: https://release.calyxos.org/ota/komodo/17/komodo-ota_update-260800620.zip
+  ota_sha256: a037ccccb71a0f104927bc89db89b89ab3a2c071035cac3dd53db7ed5ca0f773
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Pixel 9 Pro
   brand: pixel
   codename: caiman
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/caiman/17/caiman-factory-260800550.zip
-  factory_sha256: c5cfc1b2db870bd2a2782e1c581ecb19f9a0e0ac3616b14e3e79b72541e08feb
-  ota_link: https://release.calyxos.org/ota/caiman/17/caiman-ota_update-260800550.zip
-  ota_sha256: a1d1c777d4e5fa4a012557767c681edb6711d701107fe008117e1863f7842007
+  factory_link: https://release.calyxos.org/factory/caiman/17/caiman-factory-260800620.zip
+  factory_sha256: f1a5520906bb23cf4180fc920ebb4fae5592fe0df0d9513a8a8d45ba608cb6b0
+  ota_link: https://release.calyxos.org/ota/caiman/17/caiman-ota_update-260800620.zip
+  ota_sha256: cbebe358fe3fdc40cb004a696f8769934a306b0e310cffdad41523825ea31a99
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Pixel 9
   brand: pixel
   codename: tokay
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/tokay/17/tokay-factory-260800550.zip
-  factory_sha256: 595c417e6e0df11baaa7eb3351cdb9b0f6d3cc6ec444c69609ccc29f24c58d13
-  ota_link: https://release.calyxos.org/ota/tokay/17/tokay-ota_update-260800550.zip
-  ota_sha256: 15dd7124bd95118a955bfbf4f1d7b7118a9667a25be82f04aa72ba0057ac3e6e
+  factory_link: https://release.calyxos.org/factory/tokay/17/tokay-factory-260800620.zip
+  factory_sha256: 7c284782bed1f50540e54b9ea9e0cfa5fd7a829842d892feac34dcbed6a41164
+  ota_link: https://release.calyxos.org/ota/tokay/17/tokay-ota_update-260800620.zip
+  ota_sha256: 1c6990fb5a2be3f0faf3c656330a3d43aaeff2257e49cbbd33bb11d5e2d762a4
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Pixel 8a
   brand: pixel
   codename: akita
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/akita/17/akita-factory-260800550.zip
-  factory_sha256: 9cbad989c798bfaabb8e65a742e6906bb5315a7b21b2551dc5acb3429b17c519
-  ota_link: https://release.calyxos.org/ota/akita/17/akita-ota_update-260800550.zip
-  ota_sha256: '09098ed9be5a2a1e69f64a7fca1e36e8a04bf028ab940d8a4442a2c721087928'
+  factory_link: https://release.calyxos.org/factory/akita/17/akita-factory-260800620.zip
+  factory_sha256: e961c0e3209e7517893e14a280649b3d7b6b8ead04990cef2ceaf121d9a2f20c
+  ota_link: https://release.calyxos.org/ota/akita/17/akita-ota_update-260800620.zip
+  ota_sha256: c04f68e2dfc242c5bdcd8c55882385576622901246b2021c672f3bc6ed4e1fef
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 8 Pro
   brand: pixel
   codename: husky
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/husky/17/husky-factory-260800550.zip
-  factory_sha256: b97186e7accf71aa30ba879c3cb76ae9f2dae25a277153e1dc6705febdb55e07
-  ota_link: https://release.calyxos.org/ota/husky/17/husky-ota_update-260800550.zip
-  ota_sha256: 94cc8e20803d05edd1165d2b472e524c49448bf886b97a64a04d9f92bcd19772
+  factory_link: https://release.calyxos.org/factory/husky/17/husky-factory-260800620.zip
+  factory_sha256: 2594cab7b8baafa49a8d95ae714f9678cad9aaad2330c5d4995a9857acb48a42
+  ota_link: https://release.calyxos.org/ota/husky/17/husky-ota_update-260800620.zip
+  ota_sha256: 2c9e80e5d8a00427bf5b099418f428579e31edcc2d71f2d66b6a39b110a8c480
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 8
   brand: pixel
   codename: shiba
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/shiba/17/shiba-factory-260800550.zip
-  factory_sha256: 6051f6be2b10d68519ecd5943f70e8299f999ab11302f537b2da4a5ac49787d7
-  ota_link: https://release.calyxos.org/ota/shiba/17/shiba-ota_update-260800550.zip
-  ota_sha256: ae00084e2e204fd72a81dff21dbecb9a35651eec17f1c2a42279fd61ec52536d
+  factory_link: https://release.calyxos.org/factory/shiba/17/shiba-factory-260800620.zip
+  factory_sha256: e27b42d230ded8d02d491862302dc484caf5e04441b79094c10135092b48b46d
+  ota_link: https://release.calyxos.org/ota/shiba/17/shiba-ota_update-260800620.zip
+  ota_sha256: d1fa6b1689fdc4b22e5f590ffc1a74bc90018b6f2efa2f9996e789b5791c6b61
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel Fold
   brand: pixel
   codename: felix
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/felix/17/felix-factory-260800550.zip
-  factory_sha256: 11a173454a4005db97e91e1d7c985a58d61e23feceb78cf8b6af1087ab32dde7
-  ota_link: https://release.calyxos.org/ota/felix/17/felix-ota_update-260800550.zip
-  ota_sha256: 71cc95f63a941081a6b48cabc755ad5621b09a7bedf1cc9ccf019d809fffb80b
+  factory_link: https://release.calyxos.org/factory/felix/17/felix-factory-260800620.zip
+  factory_sha256: e7532259582da70725e1309fafdd6ccd1cfa1a5dacf0e187cb2524de759dabc3
+  ota_link: https://release.calyxos.org/ota/felix/17/felix-ota_update-260800620.zip
+  ota_sha256: c80515d43155d3285f18e45617607d9bda1ab4f775f71a56e252de6d6166b923
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel Tablet
   brand: pixel
   codename: tangorpro
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/tangorpro/17/tangorpro-factory-260800550.zip
-  factory_sha256: cf6b0088b1628e6beed8a35d10ba5e9468d042ac3254e5801c81ceae8e396a28
-  ota_link: https://release.calyxos.org/ota/tangorpro/17/tangorpro-ota_update-260800550.zip
-  ota_sha256: b0fcd1da1eb0989ef0db246cc12e41fb7a4be8a49aa0251d50294506c01ecc40
+  factory_link: https://release.calyxos.org/factory/tangorpro/17/tangorpro-factory-260800620.zip
+  factory_sha256: 76d3bf090720cbf830f8db0269983cb3b4e342b94080011f1ac23d7c6eb6d171
+  ota_link: https://release.calyxos.org/ota/tangorpro/17/tangorpro-ota_update-260800620.zip
+  ota_sha256: 0a3c4dcda097cec54c8bbfb83b72e28405a8726d717adb4d033c4f620b39eb1e
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 7a
   brand: pixel
   codename: lynx
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/lynx/17/lynx-factory-260800550.zip
-  factory_sha256: a4d22ab50d606c7e9bd6afae1b6f489063e89c27e4f81a8a98c0a9169ddfbf7d
-  ota_link: https://release.calyxos.org/ota/lynx/17/lynx-ota_update-260800550.zip
-  ota_sha256: e95924ae528a3c0c5b542c749c17042f88236aec27fb62ab2de020c10eb4cea6
+  factory_link: https://release.calyxos.org/factory/lynx/17/lynx-factory-260800620.zip
+  factory_sha256: f1da18013f1d9d531fdf2cd65f7c3ab18aa207eff86037f12f0926c767f78042
+  ota_link: https://release.calyxos.org/ota/lynx/17/lynx-ota_update-260800620.zip
+  ota_sha256: c1643daed9e7c8a07a4a35bf64ad587fdfcd7dcdcaafc8628bdcab2e46612271
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 7 Pro
   brand: pixel
   codename: cheetah
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/cheetah/17/cheetah-factory-260800550.zip
-  factory_sha256: '0964cce5d0c996235b8698fde1447883a1aea02608b082780eb3e7723840a788'
-  ota_link: https://release.calyxos.org/ota/cheetah/17/cheetah-ota_update-260800550.zip
-  ota_sha256: 4c5b8bc3d6ba39e6de315cadbde4258abe5074833e650dae3f9a03c9181ade22
+  factory_link: https://release.calyxos.org/factory/cheetah/17/cheetah-factory-260800620.zip
+  factory_sha256: 4327e36528051be096a822b9306e6c47ea037df8d76e2660acb4d8a42268855d
+  ota_link: https://release.calyxos.org/ota/cheetah/17/cheetah-ota_update-260800620.zip
+  ota_sha256: 833ff03e8eef7d7830f553742c69399889005c5bd6443df076c225631f743ba0
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 7
   brand: pixel
   codename: panther
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/panther/17/panther-factory-260800550.zip
-  factory_sha256: 15170d23a9e1e9aae9be7422de84a90fcdb9971829943e14f95ee0a11586bf87
-  ota_link: https://release.calyxos.org/ota/panther/17/panther-ota_update-260800550.zip
-  ota_sha256: fc2f289c85a4061342f9b8f32bcb76cce809bcb6248775641a36c4eaca1f235e
+  factory_link: https://release.calyxos.org/factory/panther/17/panther-factory-260800620.zip
+  factory_sha256: eeb80889801de64683564905dfcf208009e6761b88461f461f1829dc6cb81746
+  ota_link: https://release.calyxos.org/ota/panther/17/panther-ota_update-260800620.zip
+  ota_sha256: 2f678d37fc9ba1ce7196ddc6ea70f1713ddf0f44c88eba2cf6315031963b2a95
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 6a
   brand: pixel
   codename: bluejay
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/bluejay/17/bluejay-factory-260800550.zip
-  factory_sha256: d46ab33d9cec2cdbb75467e4e97661142e5d7c5ea8e83bba17d7398a8d38078f
-  ota_link: https://release.calyxos.org/ota/bluejay/17/bluejay-ota_update-260800550.zip
-  ota_sha256: 84f4adc57e25331b3a63bf85d9ba9c725a6142850357cb15f1385464df24ebbd
+  factory_link: https://release.calyxos.org/factory/bluejay/17/bluejay-factory-260800620.zip
+  factory_sha256: 3c45ce124897f1d6488ceb55cbea971882e37982fac64b5873f74680e5c1188e
+  ota_link: https://release.calyxos.org/ota/bluejay/17/bluejay-ota_update-260800620.zip
+  ota_sha256: 280c92ac832193aebf3ca1140d62faafee5087de5778de978acfeb94ad5fe291
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 6 Pro
   brand: pixel
   codename: raven
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/raven/17/raven-factory-260800550.zip
-  factory_sha256: 46d0233ff1f426228b81788eaa3310db8fdaaed90b9edc0319cfcd9e98c47edb
-  ota_link: https://release.calyxos.org/ota/raven/17/raven-ota_update-260800550.zip
-  ota_sha256: 868ad7c6c9c97f438439d2633694194c948d69b2b06bab3934fdf3c2f310a069
+  factory_link: https://release.calyxos.org/factory/raven/17/raven-factory-260800620.zip
+  factory_sha256: a0620d585cf114e4513174ad2556cd81e1ecb6e7bf300250c148964165e1b6db
+  ota_link: https://release.calyxos.org/ota/raven/17/raven-ota_update-260800620.zip
+  ota_sha256: 8e608acb5a5a8c7d0a169ead5b7f015a224a748757e6f734a42dcf8b162615fd
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 6
   brand: pixel
   codename: oriole
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/oriole/17/oriole-factory-260800550.zip
-  factory_sha256: 615c7359fe6f3fbd0db6270e81726ecee453bf4a7eea03ed0d53b5735aba4eb0
-  ota_link: https://release.calyxos.org/ota/oriole/17/oriole-ota_update-260800550.zip
-  ota_sha256: be007daab04bb263687c4aa13dfbb96f356bbfc74849db6b576b5e4adfffb45a
+  factory_link: https://release.calyxos.org/factory/oriole/17/oriole-factory-260800620.zip
+  factory_sha256: 3faba9e02d351ce277a9156c1082f5444153bc6bcb4771055d897166d67f3071
+  ota_link: https://release.calyxos.org/ota/oriole/17/oriole-ota_update-260800620.zip
+  ota_sha256: 02d014b03595ed8ebd5b59072744b0caf5092f3111911cec73b9d6f800014597
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: SHIFTphone 8
   brand: shift
   codename: otter
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/otter/17/otter-factory-260800550.zip
-  factory_sha256: 1fb686ed31d4fc8ebdd5e3dcc53036e75044049d8fdaadaa6ef66cfdb761bc01
-  ota_link: https://release.calyxos.org/ota/otter/17/otter-ota_update-260800550.zip
-  ota_sha256: 8eb1a2bab199352f27beadc0f4cfbccc70abca2c302193a9992c55d4f49c4cd8
+  factory_link: https://release.calyxos.org/factory/otter/17/otter-factory-260800620.zip
+  factory_sha256: 96f6383e4895defc14c6cdab6b1dbff8122d1a9295031f54364e529258f1889e
+  ota_link: https://release.calyxos.org/ota/otter/17/otter-ota_update-260800620.zip
+  ota_sha256: 39f994cb13b7393eee821f638c0a3d45be2bb69df86e321ea8d85b8849cf96eb
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 5a (5G)
   brand: pixel
   codename: barbet
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/barbet/17/barbet-factory-260800550.zip
-  factory_sha256: a2d43654cc8c092d9ff8b639415ccf3c130994cf02db3ce2f26576647455679c
-  ota_link: https://release.calyxos.org/ota/barbet/17/barbet-ota_update-260800550.zip
-  ota_sha256: 2b4baa2bb4f7bba7bbf6fe886059ff07f7c1112d4a6532d1b2eae7ee367a69ec
+  factory_link: https://release.calyxos.org/factory/barbet/17/barbet-factory-260800620.zip
+  factory_sha256: f01e63b9aef33ff315fb508c2a65518700b3b81313e70aed5d81eff8e424e7ad
+  ota_link: https://release.calyxos.org/ota/barbet/17/barbet-ota_update-260800620.zip
+  ota_sha256: 82a02dbfcbf0f0aed28bd3d8d39504d04472cb6e213842f6dfda74c4865d22c5
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 4a (5G)
   brand: pixel
   codename: bramble
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/bramble/17/bramble-factory-260800550.zip
-  factory_sha256: 47bc17906fdf99d4c64dd55dba60ff0715a73e08defd455412f710da31837858
-  ota_link: https://release.calyxos.org/ota/bramble/17/bramble-ota_update-260800550.zip
-  ota_sha256: dc1b9602b1415a180d30c8a80da97815a604f47c18df07878785fa1b23b71619
+  factory_link: https://release.calyxos.org/factory/bramble/17/bramble-factory-260800620.zip
+  factory_sha256: 52dedebe2005a66f7a1652b7cc5c4774b1a94bcb795315a9e2f2b2320c188962
+  ota_link: https://release.calyxos.org/ota/bramble/17/bramble-ota_update-260800620.zip
+  ota_sha256: 1b89a6e90ac1f6327a30ea4699da36e14c75de2377729e4a717d898c434b41da
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 5
   brand: pixel
   codename: redfin
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/redfin/17/redfin-factory-260800550.zip
-  factory_sha256: 00e834282d618802fa613c4ca486e35f977b8416223c5b3e283918369ea19cf9
-  ota_link: https://release.calyxos.org/ota/redfin/17/redfin-ota_update-260800550.zip
-  ota_sha256: 2326ba33f03f59b65108995054667d982ffec87681edcd146187c211519ef39b
+  factory_link: https://release.calyxos.org/factory/redfin/17/redfin-factory-260800620.zip
+  factory_sha256: e522d94f1cfdc05ed3a4fc30181c0fbd43a8b9b1c269797b91f315f32ca835fa
+  ota_link: https://release.calyxos.org/ota/redfin/17/redfin-ota_update-260800620.zip
+  ota_sha256: 186b348e203fd7dbfcb6f4dd1dc5a763c8881ebbb86f5bb80a5f3f862b8bdc47
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 security-express:
 - name: The Fairphone (Gen. 6)
   brand: fairphone
   codename: FP6
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/FP6/17/FP6-factory-260800550.zip
-  factory_sha256: 2c638de0458403750bad1ea6a3c36c411d616edebf42d7ec3857c9b084061327
-  ota_link: https://release.calyxos.org/ota/FP6/17/FP6-ota_update-260800550.zip
-  ota_sha256: 12c8116e7fcfa2fbad603bc893fdc3422ab24fd5e295916b0b1305d9e1a64f81
+  factory_link: https://release.calyxos.org/factory/FP6/17/FP6-factory-260800620.zip
+  factory_sha256: 07b87704ef8b1857e48661b3358c3969969e101e24e660ce165d819d351fd110
+  ota_link: https://release.calyxos.org/ota/FP6/17/FP6-ota_update-260800620.zip
+  ota_sha256: e9a6f28c524cce3d1fb496d5ffe66753db86c3c96c14b928f39225f587e58867
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Fairphone 5
   brand: fairphone
   codename: FP5
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/FP5/17/FP5-factory-260800550.zip
-  factory_sha256: 5f7e688bf843bf40b436ea52cf3d26b7f69d90e0829cd6215eff2051dc2573dc
-  ota_link: https://release.calyxos.org/ota/FP5/17/FP5-ota_update-260800550.zip
-  ota_sha256: b1033c1fa15e092b11724051d243dbf3cca9c2ef774f38c78c972a426acd3a4f
+  factory_link: https://release.calyxos.org/factory/FP5/17/FP5-factory-260800620.zip
+  factory_sha256: 9d07b9dee853bb7273ad368b80faebba4cf8935f3cffd4462980555e8c083128
+  ota_link: https://release.calyxos.org/ota/FP5/17/FP5-ota_update-260800620.zip
+  ota_sha256: 3d8cc93874e36bd406cc3caf509e8a37a19cbdc2e9dd6c450bccc98a0acb934b
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Fairphone 4
   brand: fairphone
   codename: FP4
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/FP4/17/FP4-factory-260800550.zip
-  factory_sha256: e3b6dee66f050b6a41d7cefaa11d38d794ce948a311408562ed37a8738dcb482
-  ota_link: https://release.calyxos.org/ota/FP4/17/FP4-ota_update-260800550.zip
-  ota_sha256: 675aa0d21d8a09b1382ef63bb418914c0be9f8d014963b68f88f64a3b62a03bc
+  factory_link: https://release.calyxos.org/factory/FP4/17/FP4-factory-260800620.zip
+  factory_sha256: 1976c3d3fe09e7798517b8689813b5603bb84297902264c90710cf3cb25276fe
+  ota_link: https://release.calyxos.org/ota/FP4/17/FP4-ota_update-260800620.zip
+  ota_sha256: b0168b1eca5318ad2323d7b6794ef80f33bb7669382a709f5f83168fdf5239ff
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: moto g 5G - 2024
   brand: motorola
   codename: fogo
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/fogo/17/fogo-factory-260800550.zip
-  factory_sha256: 3a84ee13018ebc8d9562fb86fe7286b405228b4388f7e0eb3be0a636a8553d42
-  ota_link: https://release.calyxos.org/ota/fogo/17/fogo-ota_update-260800550.zip
-  ota_sha256: ce92fcab573a403fce7e1b8d266f3a8affdc414f8c1402a985db688404bec3ff
+  factory_link: https://release.calyxos.org/factory/fogo/17/fogo-factory-260800620.zip
+  factory_sha256: 0bfe84d60383900c4cff6b22a1a87930fa700160a1f5c0494af80678ca46da1f
+  ota_link: https://release.calyxos.org/ota/fogo/17/fogo-ota_update-260800620.zip
+  ota_sha256: b2c566c921ac94300958ff1c8d9c923157adf393c8ba5961a29af59fad57e217
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: moto g84 5G
   brand: motorola
   codename: bangkk
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/bangkk/17/bangkk-factory-260800550.zip
-  factory_sha256: 52f32627176f7c000e8c60bc74c2244476dc92533d894b180cf7c58336761e7e
-  ota_link: https://release.calyxos.org/ota/bangkk/17/bangkk-ota_update-260800550.zip
-  ota_sha256: 4b11ebf379bbe0669cb1ff541c2cff4f1fec1d5b00ca5ed82a1ac11828b1fbc5
+  factory_link: https://release.calyxos.org/factory/bangkk/17/bangkk-factory-260800620.zip
+  factory_sha256: c2363e79bea6463b255a566b9aaf1d5f96dfc89e9c5c7125d814edbfd2b0830b
+  ota_link: https://release.calyxos.org/ota/bangkk/17/bangkk-ota_update-260800620.zip
+  ota_sha256: a6342775761f555f1479355344129e037196ae475d7f15d9460d0d3d31509dba
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: moto g34 5G and g45 5G
   brand: motorola
   codename: fogos
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/fogos/17/fogos-factory-260800550.zip
-  factory_sha256: 0473c3ecddc46121d09d6ad0c1497bdcc14cf7ec069ddb8565566c6f2e449c1f
-  ota_link: https://release.calyxos.org/ota/fogos/17/fogos-ota_update-260800550.zip
-  ota_sha256: 1c9925e716e4aba4bb1219fada50c5e2276ee162bad19a14d66ea1ca7565f201
+  factory_link: https://release.calyxos.org/factory/fogos/17/fogos-factory-260800620.zip
+  factory_sha256: f83e8d838a7fb25ea0273c3c0c8b63636125ecbe458d04d0608d5c58a917ff97
+  ota_link: https://release.calyxos.org/ota/fogos/17/fogos-ota_update-260800620.zip
+  ota_sha256: 4721231747e3f9bdadd3b3bbc00f3821890c8fce7344affa459f282c1ab38ee2
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: moto g52
   brand: motorola
   codename: rhode
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/rhode/17/rhode-factory-260800550.zip
-  factory_sha256: 4392c96d9170de50ebcca2008d7aa13f12767fe7cf7c7ef239ddd12bf925eb7c
-  ota_link: https://release.calyxos.org/ota/rhode/17/rhode-ota_update-260800550.zip
-  ota_sha256: 23c8bac8bdf18cfed801e415985d95c58341f46391d6f39f5ab2040dfce1b0e5
+  factory_link: https://release.calyxos.org/factory/rhode/17/rhode-factory-260800620.zip
+  factory_sha256: ab3ed4c7d78aa65d31e479facf084997d361c90c2900ec924af2bc869af35ccd
+  ota_link: https://release.calyxos.org/ota/rhode/17/rhode-ota_update-260800620.zip
+  ota_sha256: fec848d03e40320f0ea895e2bc4670b8026784a262c584c49eea3b5260a5bb58
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: moto g42
   brand: motorola
   codename: hawao
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/hawao/17/hawao-factory-260800550.zip
-  factory_sha256: 1fe7fe13c3c3270c71a5334e6addf9f97b531c76b2bbbd2318a68d5d42370d94
-  ota_link: https://release.calyxos.org/ota/hawao/17/hawao-ota_update-260800550.zip
-  ota_sha256: b3cdaf9daa395cd006bb5d9aec2892b32e5ad3ab3697bcf22ae93faa0342eef9
+  factory_link: https://release.calyxos.org/factory/hawao/17/hawao-factory-260800620.zip
+  factory_sha256: 303356f9bf8adc9fe7c4d57490adf76062c32dd0e3e994f22df02327e1eb25e9
+  ota_link: https://release.calyxos.org/ota/hawao/17/hawao-ota_update-260800620.zip
+  ota_sha256: f8bc4e99a912517b7bc0d94be472e9848dad116640aafeeb9429d0dcda65398f
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: moto g32
   brand: motorola
   codename: devon
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/devon/17/devon-factory-260800550.zip
-  factory_sha256: '0268ad969d0d695809c606b3a5a0c5f9b1b84529934cf2e860ef747f5d440953'
-  ota_link: https://release.calyxos.org/ota/devon/17/devon-ota_update-260800550.zip
-  ota_sha256: '023150911a875b27202b20e24c2e3338423b8d58a0ee80481dfe7e7bc13a08f7'
+  factory_link: https://release.calyxos.org/factory/devon/17/devon-factory-260800620.zip
+  factory_sha256: 9c286533f86e3c142c2a812c16d7471fbf57bd77f733074044da306ce1ca9a50
+  ota_link: https://release.calyxos.org/ota/devon/17/devon-ota_update-260800620.zip
+  ota_sha256: 880c38723f586ddd344ff3272a196d28dba1d7d7f8a1af1b097fa6392bc28103
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Pixel 10a
   brand: pixel
   codename: stallion
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/stallion/17/stallion-factory-260800550.zip
-  factory_sha256: af3324b46e8339832bec840166df040138eea1a4e68ee64c3fbd24cfd19fe044
-  ota_link: https://release.calyxos.org/ota/stallion/17/stallion-ota_update-260800550.zip
-  ota_sha256: 8e5d2c467de0e9c7ebcafab03ef4d241da4d90538bf797d1c7b481cdcd00b0f2
+  factory_link: https://release.calyxos.org/factory/stallion/17/stallion-factory-260800620.zip
+  factory_sha256: d27423f22e85b7c9bb0d2595fabc96351bbff60dc3932c1b095f3e447c76eb5d
+  ota_link: https://release.calyxos.org/ota/stallion/17/stallion-ota_update-260800620.zip
+  ota_sha256: d6fa52e1d2e92873669d32848f1cc28b93b1f5ff509f37808ecfab5e94a5ab91
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Pixel 9a
   brand: pixel
   codename: tegu
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/tegu/17/tegu-factory-260800550.zip
-  factory_sha256: b81cc943f8d45ce55a8da01841a234bbeba88dad26cade473e07c3f28fb87065
-  ota_link: https://release.calyxos.org/ota/tegu/17/tegu-ota_update-260800550.zip
-  ota_sha256: f9ce81158d87ce9e8af1855b3f09139ed4aebd420be029e98858849b42b46d43
+  factory_link: https://release.calyxos.org/factory/tegu/17/tegu-factory-260800620.zip
+  factory_sha256: 01af5d90ecf3e623999814dce45f6b1145a4c4e1bdbd8aba42251ebed7702404
+  ota_link: https://release.calyxos.org/ota/tegu/17/tegu-ota_update-260800620.zip
+  ota_sha256: '08ad2ec87a41cd6717714e59e1cb5b5a7ac19823464241f21c8e02f79d27a115'
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Pixel 9 Pro Fold
   brand: pixel
   codename: comet
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/comet/17/comet-factory-260800550.zip
-  factory_sha256: d9bc33c20960050a5a1ddd47ea5a7954b187e764641877b1fccea1aadb218570
-  ota_link: https://release.calyxos.org/ota/comet/17/comet-ota_update-260800550.zip
-  ota_sha256: 71fdc3e419e713eef26092ab6a5c0ab0207b64c8cbaf28c326def91cc6387464
+  factory_link: https://release.calyxos.org/factory/comet/17/comet-factory-260800620.zip
+  factory_sha256: 7f761d1e8a9eb682c2f07ad0217b6a2da877a435849f470fe8a42e5147f16733
+  ota_link: https://release.calyxos.org/ota/comet/17/comet-ota_update-260800620.zip
+  ota_sha256: 89eff955f1b30b303530a57804f1887bde751c578d5a081677d64f2332925fad
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Pixel 9 Pro XL
   brand: pixel
   codename: komodo
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/komodo/17/komodo-factory-260800550.zip
-  factory_sha256: 1e23be271948c8448ce12c8884497e77acacaf08fb9fdcd08540c1a3d7310f36
-  ota_link: https://release.calyxos.org/ota/komodo/17/komodo-ota_update-260800550.zip
-  ota_sha256: 52975a23a57ae29fb77337f7bc6901dcbf68b8eae9ebd8058366719b5620dcdb
+  factory_link: https://release.calyxos.org/factory/komodo/17/komodo-factory-260800620.zip
+  factory_sha256: ae101fef0ab174f41500fc5aab6cddad2f64d5927faf2315ea2e1206487016fd
+  ota_link: https://release.calyxos.org/ota/komodo/17/komodo-ota_update-260800620.zip
+  ota_sha256: a037ccccb71a0f104927bc89db89b89ab3a2c071035cac3dd53db7ed5ca0f773
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Pixel 9 Pro
   brand: pixel
   codename: caiman
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/caiman/17/caiman-factory-260800550.zip
-  factory_sha256: c5cfc1b2db870bd2a2782e1c581ecb19f9a0e0ac3616b14e3e79b72541e08feb
-  ota_link: https://release.calyxos.org/ota/caiman/17/caiman-ota_update-260800550.zip
-  ota_sha256: a1d1c777d4e5fa4a012557767c681edb6711d701107fe008117e1863f7842007
+  factory_link: https://release.calyxos.org/factory/caiman/17/caiman-factory-260800620.zip
+  factory_sha256: f1a5520906bb23cf4180fc920ebb4fae5592fe0df0d9513a8a8d45ba608cb6b0
+  ota_link: https://release.calyxos.org/ota/caiman/17/caiman-ota_update-260800620.zip
+  ota_sha256: cbebe358fe3fdc40cb004a696f8769934a306b0e310cffdad41523825ea31a99
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Pixel 9
   brand: pixel
   codename: tokay
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/tokay/17/tokay-factory-260800550.zip
-  factory_sha256: 595c417e6e0df11baaa7eb3351cdb9b0f6d3cc6ec444c69609ccc29f24c58d13
-  ota_link: https://release.calyxos.org/ota/tokay/17/tokay-ota_update-260800550.zip
-  ota_sha256: 15dd7124bd95118a955bfbf4f1d7b7118a9667a25be82f04aa72ba0057ac3e6e
+  factory_link: https://release.calyxos.org/factory/tokay/17/tokay-factory-260800620.zip
+  factory_sha256: 7c284782bed1f50540e54b9ea9e0cfa5fd7a829842d892feac34dcbed6a41164
+  ota_link: https://release.calyxos.org/ota/tokay/17/tokay-ota_update-260800620.zip
+  ota_sha256: 1c6990fb5a2be3f0faf3c656330a3d43aaeff2257e49cbbd33bb11d5e2d762a4
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Pixel 8a
   brand: pixel
   codename: akita
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/akita/17/akita-factory-260800550.zip
-  factory_sha256: 9cbad989c798bfaabb8e65a742e6906bb5315a7b21b2551dc5acb3429b17c519
-  ota_link: https://release.calyxos.org/ota/akita/17/akita-ota_update-260800550.zip
-  ota_sha256: '09098ed9be5a2a1e69f64a7fca1e36e8a04bf028ab940d8a4442a2c721087928'
+  factory_link: https://release.calyxos.org/factory/akita/17/akita-factory-260800620.zip
+  factory_sha256: e961c0e3209e7517893e14a280649b3d7b6b8ead04990cef2ceaf121d9a2f20c
+  ota_link: https://release.calyxos.org/ota/akita/17/akita-ota_update-260800620.zip
+  ota_sha256: c04f68e2dfc242c5bdcd8c55882385576622901246b2021c672f3bc6ed4e1fef
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 8 Pro
   brand: pixel
   codename: husky
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/husky/17/husky-factory-260800550.zip
-  factory_sha256: b97186e7accf71aa30ba879c3cb76ae9f2dae25a277153e1dc6705febdb55e07
-  ota_link: https://release.calyxos.org/ota/husky/17/husky-ota_update-260800550.zip
-  ota_sha256: 94cc8e20803d05edd1165d2b472e524c49448bf886b97a64a04d9f92bcd19772
+  factory_link: https://release.calyxos.org/factory/husky/17/husky-factory-260800620.zip
+  factory_sha256: 2594cab7b8baafa49a8d95ae714f9678cad9aaad2330c5d4995a9857acb48a42
+  ota_link: https://release.calyxos.org/ota/husky/17/husky-ota_update-260800620.zip
+  ota_sha256: 2c9e80e5d8a00427bf5b099418f428579e31edcc2d71f2d66b6a39b110a8c480
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 8
   brand: pixel
   codename: shiba
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/shiba/17/shiba-factory-260800550.zip
-  factory_sha256: 6051f6be2b10d68519ecd5943f70e8299f999ab11302f537b2da4a5ac49787d7
-  ota_link: https://release.calyxos.org/ota/shiba/17/shiba-ota_update-260800550.zip
-  ota_sha256: ae00084e2e204fd72a81dff21dbecb9a35651eec17f1c2a42279fd61ec52536d
+  factory_link: https://release.calyxos.org/factory/shiba/17/shiba-factory-260800620.zip
+  factory_sha256: e27b42d230ded8d02d491862302dc484caf5e04441b79094c10135092b48b46d
+  ota_link: https://release.calyxos.org/ota/shiba/17/shiba-ota_update-260800620.zip
+  ota_sha256: d1fa6b1689fdc4b22e5f590ffc1a74bc90018b6f2efa2f9996e789b5791c6b61
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel Fold
   brand: pixel
   codename: felix
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/felix/17/felix-factory-260800550.zip
-  factory_sha256: 11a173454a4005db97e91e1d7c985a58d61e23feceb78cf8b6af1087ab32dde7
-  ota_link: https://release.calyxos.org/ota/felix/17/felix-ota_update-260800550.zip
-  ota_sha256: 71cc95f63a941081a6b48cabc755ad5621b09a7bedf1cc9ccf019d809fffb80b
+  factory_link: https://release.calyxos.org/factory/felix/17/felix-factory-260800620.zip
+  factory_sha256: e7532259582da70725e1309fafdd6ccd1cfa1a5dacf0e187cb2524de759dabc3
+  ota_link: https://release.calyxos.org/ota/felix/17/felix-ota_update-260800620.zip
+  ota_sha256: c80515d43155d3285f18e45617607d9bda1ab4f775f71a56e252de6d6166b923
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel Tablet
   brand: pixel
   codename: tangorpro
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/tangorpro/17/tangorpro-factory-260800550.zip
-  factory_sha256: cf6b0088b1628e6beed8a35d10ba5e9468d042ac3254e5801c81ceae8e396a28
-  ota_link: https://release.calyxos.org/ota/tangorpro/17/tangorpro-ota_update-260800550.zip
-  ota_sha256: b0fcd1da1eb0989ef0db246cc12e41fb7a4be8a49aa0251d50294506c01ecc40
+  factory_link: https://release.calyxos.org/factory/tangorpro/17/tangorpro-factory-260800620.zip
+  factory_sha256: 76d3bf090720cbf830f8db0269983cb3b4e342b94080011f1ac23d7c6eb6d171
+  ota_link: https://release.calyxos.org/ota/tangorpro/17/tangorpro-ota_update-260800620.zip
+  ota_sha256: 0a3c4dcda097cec54c8bbfb83b72e28405a8726d717adb4d033c4f620b39eb1e
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 7a
   brand: pixel
   codename: lynx
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/lynx/17/lynx-factory-260800550.zip
-  factory_sha256: a4d22ab50d606c7e9bd6afae1b6f489063e89c27e4f81a8a98c0a9169ddfbf7d
-  ota_link: https://release.calyxos.org/ota/lynx/17/lynx-ota_update-260800550.zip
-  ota_sha256: e95924ae528a3c0c5b542c749c17042f88236aec27fb62ab2de020c10eb4cea6
+  factory_link: https://release.calyxos.org/factory/lynx/17/lynx-factory-260800620.zip
+  factory_sha256: f1da18013f1d9d531fdf2cd65f7c3ab18aa207eff86037f12f0926c767f78042
+  ota_link: https://release.calyxos.org/ota/lynx/17/lynx-ota_update-260800620.zip
+  ota_sha256: c1643daed9e7c8a07a4a35bf64ad587fdfcd7dcdcaafc8628bdcab2e46612271
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 7 Pro
   brand: pixel
   codename: cheetah
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/cheetah/17/cheetah-factory-260800550.zip
-  factory_sha256: '0964cce5d0c996235b8698fde1447883a1aea02608b082780eb3e7723840a788'
-  ota_link: https://release.calyxos.org/ota/cheetah/17/cheetah-ota_update-260800550.zip
-  ota_sha256: 4c5b8bc3d6ba39e6de315cadbde4258abe5074833e650dae3f9a03c9181ade22
+  factory_link: https://release.calyxos.org/factory/cheetah/17/cheetah-factory-260800620.zip
+  factory_sha256: 4327e36528051be096a822b9306e6c47ea037df8d76e2660acb4d8a42268855d
+  ota_link: https://release.calyxos.org/ota/cheetah/17/cheetah-ota_update-260800620.zip
+  ota_sha256: 833ff03e8eef7d7830f553742c69399889005c5bd6443df076c225631f743ba0
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 7
   brand: pixel
   codename: panther
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/panther/17/panther-factory-260800550.zip
-  factory_sha256: 15170d23a9e1e9aae9be7422de84a90fcdb9971829943e14f95ee0a11586bf87
-  ota_link: https://release.calyxos.org/ota/panther/17/panther-ota_update-260800550.zip
-  ota_sha256: fc2f289c85a4061342f9b8f32bcb76cce809bcb6248775641a36c4eaca1f235e
+  factory_link: https://release.calyxos.org/factory/panther/17/panther-factory-260800620.zip
+  factory_sha256: eeb80889801de64683564905dfcf208009e6761b88461f461f1829dc6cb81746
+  ota_link: https://release.calyxos.org/ota/panther/17/panther-ota_update-260800620.zip
+  ota_sha256: 2f678d37fc9ba1ce7196ddc6ea70f1713ddf0f44c88eba2cf6315031963b2a95
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 6a
   brand: pixel
   codename: bluejay
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/bluejay/17/bluejay-factory-260800550.zip
-  factory_sha256: d46ab33d9cec2cdbb75467e4e97661142e5d7c5ea8e83bba17d7398a8d38078f
-  ota_link: https://release.calyxos.org/ota/bluejay/17/bluejay-ota_update-260800550.zip
-  ota_sha256: 84f4adc57e25331b3a63bf85d9ba9c725a6142850357cb15f1385464df24ebbd
+  factory_link: https://release.calyxos.org/factory/bluejay/17/bluejay-factory-260800620.zip
+  factory_sha256: 3c45ce124897f1d6488ceb55cbea971882e37982fac64b5873f74680e5c1188e
+  ota_link: https://release.calyxos.org/ota/bluejay/17/bluejay-ota_update-260800620.zip
+  ota_sha256: 280c92ac832193aebf3ca1140d62faafee5087de5778de978acfeb94ad5fe291
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 6 Pro
   brand: pixel
   codename: raven
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/raven/17/raven-factory-260800550.zip
-  factory_sha256: 46d0233ff1f426228b81788eaa3310db8fdaaed90b9edc0319cfcd9e98c47edb
-  ota_link: https://release.calyxos.org/ota/raven/17/raven-ota_update-260800550.zip
-  ota_sha256: 868ad7c6c9c97f438439d2633694194c948d69b2b06bab3934fdf3c2f310a069
+  factory_link: https://release.calyxos.org/factory/raven/17/raven-factory-260800620.zip
+  factory_sha256: a0620d585cf114e4513174ad2556cd81e1ecb6e7bf300250c148964165e1b6db
+  ota_link: https://release.calyxos.org/ota/raven/17/raven-ota_update-260800620.zip
+  ota_sha256: 8e608acb5a5a8c7d0a169ead5b7f015a224a748757e6f734a42dcf8b162615fd
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 6
   brand: pixel
   codename: oriole
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/oriole/17/oriole-factory-260800550.zip
-  factory_sha256: 615c7359fe6f3fbd0db6270e81726ecee453bf4a7eea03ed0d53b5735aba4eb0
-  ota_link: https://release.calyxos.org/ota/oriole/17/oriole-ota_update-260800550.zip
-  ota_sha256: be007daab04bb263687c4aa13dfbb96f356bbfc74849db6b576b5e4adfffb45a
+  factory_link: https://release.calyxos.org/factory/oriole/17/oriole-factory-260800620.zip
+  factory_sha256: 3faba9e02d351ce277a9156c1082f5444153bc6bcb4771055d897166d67f3071
+  ota_link: https://release.calyxos.org/ota/oriole/17/oriole-ota_update-260800620.zip
+  ota_sha256: 02d014b03595ed8ebd5b59072744b0caf5092f3111911cec73b9d6f800014597
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: SHIFTphone 8
   brand: shift
   codename: otter
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/otter/17/otter-factory-260800550.zip
-  factory_sha256: 1fb686ed31d4fc8ebdd5e3dcc53036e75044049d8fdaadaa6ef66cfdb761bc01
-  ota_link: https://release.calyxos.org/ota/otter/17/otter-ota_update-260800550.zip
-  ota_sha256: 8eb1a2bab199352f27beadc0f4cfbccc70abca2c302193a9992c55d4f49c4cd8
+  factory_link: https://release.calyxos.org/factory/otter/17/otter-factory-260800620.zip
+  factory_sha256: 96f6383e4895defc14c6cdab6b1dbff8122d1a9295031f54364e529258f1889e
+  ota_link: https://release.calyxos.org/ota/otter/17/otter-ota_update-260800620.zip
+  ota_sha256: 39f994cb13b7393eee821f638c0a3d45be2bb69df86e321ea8d85b8849cf96eb
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 5a (5G)
   brand: pixel
   codename: barbet
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/barbet/17/barbet-factory-260800550.zip
-  factory_sha256: a2d43654cc8c092d9ff8b639415ccf3c130994cf02db3ce2f26576647455679c
-  ota_link: https://release.calyxos.org/ota/barbet/17/barbet-ota_update-260800550.zip
-  ota_sha256: 2b4baa2bb4f7bba7bbf6fe886059ff07f7c1112d4a6532d1b2eae7ee367a69ec
+  factory_link: https://release.calyxos.org/factory/barbet/17/barbet-factory-260800620.zip
+  factory_sha256: f01e63b9aef33ff315fb508c2a65518700b3b81313e70aed5d81eff8e424e7ad
+  ota_link: https://release.calyxos.org/ota/barbet/17/barbet-ota_update-260800620.zip
+  ota_sha256: 82a02dbfcbf0f0aed28bd3d8d39504d04472cb6e213842f6dfda74c4865d22c5
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 4a (5G)
   brand: pixel
   codename: bramble
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/bramble/17/bramble-factory-260800550.zip
-  factory_sha256: 47bc17906fdf99d4c64dd55dba60ff0715a73e08defd455412f710da31837858
-  ota_link: https://release.calyxos.org/ota/bramble/17/bramble-ota_update-260800550.zip
-  ota_sha256: dc1b9602b1415a180d30c8a80da97815a604f47c18df07878785fa1b23b71619
+  factory_link: https://release.calyxos.org/factory/bramble/17/bramble-factory-260800620.zip
+  factory_sha256: 52dedebe2005a66f7a1652b7cc5c4774b1a94bcb795315a9e2f2b2320c188962
+  ota_link: https://release.calyxos.org/ota/bramble/17/bramble-ota_update-260800620.zip
+  ota_sha256: 1b89a6e90ac1f6327a30ea4699da36e14c75de2377729e4a717d898c434b41da
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 5
   brand: pixel
   codename: redfin
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/redfin/17/redfin-factory-260800550.zip
-  factory_sha256: 00e834282d618802fa613c4ca486e35f977b8416223c5b3e283918369ea19cf9
-  ota_link: https://release.calyxos.org/ota/redfin/17/redfin-ota_update-260800550.zip
-  ota_sha256: 2326ba33f03f59b65108995054667d982ffec87681edcd146187c211519ef39b
+  factory_link: https://release.calyxos.org/factory/redfin/17/redfin-factory-260800620.zip
+  factory_sha256: e522d94f1cfdc05ed3a4fc30181c0fbd43a8b9b1c269797b91f315f32ca835fa
+  ota_link: https://release.calyxos.org/ota/redfin/17/redfin-ota_update-260800620.zip
+  ota_sha256: 186b348e203fd7dbfcb6f4dd1dc5a763c8881ebbb86f5bb80a5f3f862b8bdc47
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 factory:
 - name: The Fairphone (Gen. 6)
   brand: fairphone
   codename: FP6
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/FP6/17/FP6-factory-260800550.zip
-  factory_sha256: 2c638de0458403750bad1ea6a3c36c411d616edebf42d7ec3857c9b084061327
-  ota_link: https://release.calyxos.org/ota/FP6/17/FP6-ota_update-260800550.zip
-  ota_sha256: 12c8116e7fcfa2fbad603bc893fdc3422ab24fd5e295916b0b1305d9e1a64f81
+  factory_link: https://release.calyxos.org/factory/FP6/17/FP6-factory-260800620.zip
+  factory_sha256: 07b87704ef8b1857e48661b3358c3969969e101e24e660ce165d819d351fd110
+  ota_link: https://release.calyxos.org/ota/FP6/17/FP6-ota_update-260800620.zip
+  ota_sha256: e9a6f28c524cce3d1fb496d5ffe66753db86c3c96c14b928f39225f587e58867
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Fairphone 5
   brand: fairphone
   codename: FP5
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/FP5/17/FP5-factory-260800550.zip
-  factory_sha256: 5f7e688bf843bf40b436ea52cf3d26b7f69d90e0829cd6215eff2051dc2573dc
-  ota_link: https://release.calyxos.org/ota/FP5/17/FP5-ota_update-260800550.zip
-  ota_sha256: b1033c1fa15e092b11724051d243dbf3cca9c2ef774f38c78c972a426acd3a4f
+  factory_link: https://release.calyxos.org/factory/FP5/17/FP5-factory-260800620.zip
+  factory_sha256: 9d07b9dee853bb7273ad368b80faebba4cf8935f3cffd4462980555e8c083128
+  ota_link: https://release.calyxos.org/ota/FP5/17/FP5-ota_update-260800620.zip
+  ota_sha256: 3d8cc93874e36bd406cc3caf509e8a37a19cbdc2e9dd6c450bccc98a0acb934b
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Fairphone 4
   brand: fairphone
   codename: FP4
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/FP4/17/FP4-factory-260800550.zip
-  factory_sha256: e3b6dee66f050b6a41d7cefaa11d38d794ce948a311408562ed37a8738dcb482
-  ota_link: https://release.calyxos.org/ota/FP4/17/FP4-ota_update-260800550.zip
-  ota_sha256: 675aa0d21d8a09b1382ef63bb418914c0be9f8d014963b68f88f64a3b62a03bc
+  factory_link: https://release.calyxos.org/factory/FP4/17/FP4-factory-260800620.zip
+  factory_sha256: 1976c3d3fe09e7798517b8689813b5603bb84297902264c90710cf3cb25276fe
+  ota_link: https://release.calyxos.org/ota/FP4/17/FP4-ota_update-260800620.zip
+  ota_sha256: b0168b1eca5318ad2323d7b6794ef80f33bb7669382a709f5f83168fdf5239ff
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: moto g 5G - 2024
   brand: motorola
   codename: fogo
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/fogo/17/fogo-factory-260800550.zip
-  factory_sha256: 3a84ee13018ebc8d9562fb86fe7286b405228b4388f7e0eb3be0a636a8553d42
-  ota_link: https://release.calyxos.org/ota/fogo/17/fogo-ota_update-260800550.zip
-  ota_sha256: ce92fcab573a403fce7e1b8d266f3a8affdc414f8c1402a985db688404bec3ff
+  factory_link: https://release.calyxos.org/factory/fogo/17/fogo-factory-260800620.zip
+  factory_sha256: 0bfe84d60383900c4cff6b22a1a87930fa700160a1f5c0494af80678ca46da1f
+  ota_link: https://release.calyxos.org/ota/fogo/17/fogo-ota_update-260800620.zip
+  ota_sha256: b2c566c921ac94300958ff1c8d9c923157adf393c8ba5961a29af59fad57e217
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: moto g84 5G
   brand: motorola
   codename: bangkk
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/bangkk/17/bangkk-factory-260800550.zip
-  factory_sha256: 52f32627176f7c000e8c60bc74c2244476dc92533d894b180cf7c58336761e7e
-  ota_link: https://release.calyxos.org/ota/bangkk/17/bangkk-ota_update-260800550.zip
-  ota_sha256: 4b11ebf379bbe0669cb1ff541c2cff4f1fec1d5b00ca5ed82a1ac11828b1fbc5
+  factory_link: https://release.calyxos.org/factory/bangkk/17/bangkk-factory-260800620.zip
+  factory_sha256: c2363e79bea6463b255a566b9aaf1d5f96dfc89e9c5c7125d814edbfd2b0830b
+  ota_link: https://release.calyxos.org/ota/bangkk/17/bangkk-ota_update-260800620.zip
+  ota_sha256: a6342775761f555f1479355344129e037196ae475d7f15d9460d0d3d31509dba
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: moto g34 5G and g45 5G
   brand: motorola
   codename: fogos
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/fogos/17/fogos-factory-260800550.zip
-  factory_sha256: 0473c3ecddc46121d09d6ad0c1497bdcc14cf7ec069ddb8565566c6f2e449c1f
-  ota_link: https://release.calyxos.org/ota/fogos/17/fogos-ota_update-260800550.zip
-  ota_sha256: 1c9925e716e4aba4bb1219fada50c5e2276ee162bad19a14d66ea1ca7565f201
+  factory_link: https://release.calyxos.org/factory/fogos/17/fogos-factory-260800620.zip
+  factory_sha256: f83e8d838a7fb25ea0273c3c0c8b63636125ecbe458d04d0608d5c58a917ff97
+  ota_link: https://release.calyxos.org/ota/fogos/17/fogos-ota_update-260800620.zip
+  ota_sha256: 4721231747e3f9bdadd3b3bbc00f3821890c8fce7344affa459f282c1ab38ee2
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: moto g52
   brand: motorola
   codename: rhode
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/rhode/17/rhode-factory-260800550.zip
-  factory_sha256: 4392c96d9170de50ebcca2008d7aa13f12767fe7cf7c7ef239ddd12bf925eb7c
-  ota_link: https://release.calyxos.org/ota/rhode/17/rhode-ota_update-260800550.zip
-  ota_sha256: 23c8bac8bdf18cfed801e415985d95c58341f46391d6f39f5ab2040dfce1b0e5
+  factory_link: https://release.calyxos.org/factory/rhode/17/rhode-factory-260800620.zip
+  factory_sha256: ab3ed4c7d78aa65d31e479facf084997d361c90c2900ec924af2bc869af35ccd
+  ota_link: https://release.calyxos.org/ota/rhode/17/rhode-ota_update-260800620.zip
+  ota_sha256: fec848d03e40320f0ea895e2bc4670b8026784a262c584c49eea3b5260a5bb58
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: moto g42
   brand: motorola
   codename: hawao
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/hawao/17/hawao-factory-260800550.zip
-  factory_sha256: 1fe7fe13c3c3270c71a5334e6addf9f97b531c76b2bbbd2318a68d5d42370d94
-  ota_link: https://release.calyxos.org/ota/hawao/17/hawao-ota_update-260800550.zip
-  ota_sha256: b3cdaf9daa395cd006bb5d9aec2892b32e5ad3ab3697bcf22ae93faa0342eef9
+  factory_link: https://release.calyxos.org/factory/hawao/17/hawao-factory-260800620.zip
+  factory_sha256: 303356f9bf8adc9fe7c4d57490adf76062c32dd0e3e994f22df02327e1eb25e9
+  ota_link: https://release.calyxos.org/ota/hawao/17/hawao-ota_update-260800620.zip
+  ota_sha256: f8bc4e99a912517b7bc0d94be472e9848dad116640aafeeb9429d0dcda65398f
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: moto g32
   brand: motorola
   codename: devon
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/devon/17/devon-factory-260800550.zip
-  factory_sha256: '0268ad969d0d695809c606b3a5a0c5f9b1b84529934cf2e860ef747f5d440953'
-  ota_link: https://release.calyxos.org/ota/devon/17/devon-ota_update-260800550.zip
-  ota_sha256: '023150911a875b27202b20e24c2e3338423b8d58a0ee80481dfe7e7bc13a08f7'
+  factory_link: https://release.calyxos.org/factory/devon/17/devon-factory-260800620.zip
+  factory_sha256: 9c286533f86e3c142c2a812c16d7471fbf57bd77f733074044da306ce1ca9a50
+  ota_link: https://release.calyxos.org/ota/devon/17/devon-ota_update-260800620.zip
+  ota_sha256: 880c38723f586ddd344ff3272a196d28dba1d7d7f8a1af1b097fa6392bc28103
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Pixel 10a
   brand: pixel
   codename: stallion
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/stallion/17/stallion-factory-260800550.zip
-  factory_sha256: af3324b46e8339832bec840166df040138eea1a4e68ee64c3fbd24cfd19fe044
-  ota_link: https://release.calyxos.org/ota/stallion/17/stallion-ota_update-260800550.zip
-  ota_sha256: 8e5d2c467de0e9c7ebcafab03ef4d241da4d90538bf797d1c7b481cdcd00b0f2
+  factory_link: https://release.calyxos.org/factory/stallion/17/stallion-factory-260800620.zip
+  factory_sha256: d27423f22e85b7c9bb0d2595fabc96351bbff60dc3932c1b095f3e447c76eb5d
+  ota_link: https://release.calyxos.org/ota/stallion/17/stallion-ota_update-260800620.zip
+  ota_sha256: d6fa52e1d2e92873669d32848f1cc28b93b1f5ff509f37808ecfab5e94a5ab91
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Pixel 9a
   brand: pixel
   codename: tegu
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/tegu/17/tegu-factory-260800550.zip
-  factory_sha256: b81cc943f8d45ce55a8da01841a234bbeba88dad26cade473e07c3f28fb87065
-  ota_link: https://release.calyxos.org/ota/tegu/17/tegu-ota_update-260800550.zip
-  ota_sha256: f9ce81158d87ce9e8af1855b3f09139ed4aebd420be029e98858849b42b46d43
+  factory_link: https://release.calyxos.org/factory/tegu/17/tegu-factory-260800620.zip
+  factory_sha256: 01af5d90ecf3e623999814dce45f6b1145a4c4e1bdbd8aba42251ebed7702404
+  ota_link: https://release.calyxos.org/ota/tegu/17/tegu-ota_update-260800620.zip
+  ota_sha256: '08ad2ec87a41cd6717714e59e1cb5b5a7ac19823464241f21c8e02f79d27a115'
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Pixel 9 Pro Fold
   brand: pixel
   codename: comet
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/comet/17/comet-factory-260800550.zip
-  factory_sha256: d9bc33c20960050a5a1ddd47ea5a7954b187e764641877b1fccea1aadb218570
-  ota_link: https://release.calyxos.org/ota/comet/17/comet-ota_update-260800550.zip
-  ota_sha256: 71fdc3e419e713eef26092ab6a5c0ab0207b64c8cbaf28c326def91cc6387464
+  factory_link: https://release.calyxos.org/factory/comet/17/comet-factory-260800620.zip
+  factory_sha256: 7f761d1e8a9eb682c2f07ad0217b6a2da877a435849f470fe8a42e5147f16733
+  ota_link: https://release.calyxos.org/ota/comet/17/comet-ota_update-260800620.zip
+  ota_sha256: 89eff955f1b30b303530a57804f1887bde751c578d5a081677d64f2332925fad
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Pixel 9 Pro XL
   brand: pixel
   codename: komodo
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/komodo/17/komodo-factory-260800550.zip
-  factory_sha256: 1e23be271948c8448ce12c8884497e77acacaf08fb9fdcd08540c1a3d7310f36
-  ota_link: https://release.calyxos.org/ota/komodo/17/komodo-ota_update-260800550.zip
-  ota_sha256: 52975a23a57ae29fb77337f7bc6901dcbf68b8eae9ebd8058366719b5620dcdb
+  factory_link: https://release.calyxos.org/factory/komodo/17/komodo-factory-260800620.zip
+  factory_sha256: ae101fef0ab174f41500fc5aab6cddad2f64d5927faf2315ea2e1206487016fd
+  ota_link: https://release.calyxos.org/ota/komodo/17/komodo-ota_update-260800620.zip
+  ota_sha256: a037ccccb71a0f104927bc89db89b89ab3a2c071035cac3dd53db7ed5ca0f773
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Pixel 9 Pro
   brand: pixel
   codename: caiman
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/caiman/17/caiman-factory-260800550.zip
-  factory_sha256: c5cfc1b2db870bd2a2782e1c581ecb19f9a0e0ac3616b14e3e79b72541e08feb
-  ota_link: https://release.calyxos.org/ota/caiman/17/caiman-ota_update-260800550.zip
-  ota_sha256: a1d1c777d4e5fa4a012557767c681edb6711d701107fe008117e1863f7842007
+  factory_link: https://release.calyxos.org/factory/caiman/17/caiman-factory-260800620.zip
+  factory_sha256: f1a5520906bb23cf4180fc920ebb4fae5592fe0df0d9513a8a8d45ba608cb6b0
+  ota_link: https://release.calyxos.org/ota/caiman/17/caiman-ota_update-260800620.zip
+  ota_sha256: cbebe358fe3fdc40cb004a696f8769934a306b0e310cffdad41523825ea31a99
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Pixel 9
   brand: pixel
   codename: tokay
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/tokay/17/tokay-factory-260800550.zip
-  factory_sha256: 595c417e6e0df11baaa7eb3351cdb9b0f6d3cc6ec444c69609ccc29f24c58d13
-  ota_link: https://release.calyxos.org/ota/tokay/17/tokay-ota_update-260800550.zip
-  ota_sha256: 15dd7124bd95118a955bfbf4f1d7b7118a9667a25be82f04aa72ba0057ac3e6e
+  factory_link: https://release.calyxos.org/factory/tokay/17/tokay-factory-260800620.zip
+  factory_sha256: 7c284782bed1f50540e54b9ea9e0cfa5fd7a829842d892feac34dcbed6a41164
+  ota_link: https://release.calyxos.org/ota/tokay/17/tokay-ota_update-260800620.zip
+  ota_sha256: 1c6990fb5a2be3f0faf3c656330a3d43aaeff2257e49cbbd33bb11d5e2d762a4
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-27'
+  date: '2026-12-08'
 - name: Pixel 8a
   brand: pixel
   codename: akita
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/akita/17/akita-factory-260800550.zip
-  factory_sha256: 9cbad989c798bfaabb8e65a742e6906bb5315a7b21b2551dc5acb3429b17c519
-  ota_link: https://release.calyxos.org/ota/akita/17/akita-ota_update-260800550.zip
-  ota_sha256: '09098ed9be5a2a1e69f64a7fca1e36e8a04bf028ab940d8a4442a2c721087928'
+  factory_link: https://release.calyxos.org/factory/akita/17/akita-factory-260800620.zip
+  factory_sha256: e961c0e3209e7517893e14a280649b3d7b6b8ead04990cef2ceaf121d9a2f20c
+  ota_link: https://release.calyxos.org/ota/akita/17/akita-ota_update-260800620.zip
+  ota_sha256: c04f68e2dfc242c5bdcd8c55882385576622901246b2021c672f3bc6ed4e1fef
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 8 Pro
   brand: pixel
   codename: husky
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/husky/17/husky-factory-260800550.zip
-  factory_sha256: b97186e7accf71aa30ba879c3cb76ae9f2dae25a277153e1dc6705febdb55e07
-  ota_link: https://release.calyxos.org/ota/husky/17/husky-ota_update-260800550.zip
-  ota_sha256: 94cc8e20803d05edd1165d2b472e524c49448bf886b97a64a04d9f92bcd19772
+  factory_link: https://release.calyxos.org/factory/husky/17/husky-factory-260800620.zip
+  factory_sha256: 2594cab7b8baafa49a8d95ae714f9678cad9aaad2330c5d4995a9857acb48a42
+  ota_link: https://release.calyxos.org/ota/husky/17/husky-ota_update-260800620.zip
+  ota_sha256: 2c9e80e5d8a00427bf5b099418f428579e31edcc2d71f2d66b6a39b110a8c480
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 8
   brand: pixel
   codename: shiba
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/shiba/17/shiba-factory-260800550.zip
-  factory_sha256: 6051f6be2b10d68519ecd5943f70e8299f999ab11302f537b2da4a5ac49787d7
-  ota_link: https://release.calyxos.org/ota/shiba/17/shiba-ota_update-260800550.zip
-  ota_sha256: ae00084e2e204fd72a81dff21dbecb9a35651eec17f1c2a42279fd61ec52536d
+  factory_link: https://release.calyxos.org/factory/shiba/17/shiba-factory-260800620.zip
+  factory_sha256: e27b42d230ded8d02d491862302dc484caf5e04441b79094c10135092b48b46d
+  ota_link: https://release.calyxos.org/ota/shiba/17/shiba-ota_update-260800620.zip
+  ota_sha256: d1fa6b1689fdc4b22e5f590ffc1a74bc90018b6f2efa2f9996e789b5791c6b61
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel Fold
   brand: pixel
   codename: felix
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/felix/17/felix-factory-260800550.zip
-  factory_sha256: 11a173454a4005db97e91e1d7c985a58d61e23feceb78cf8b6af1087ab32dde7
-  ota_link: https://release.calyxos.org/ota/felix/17/felix-ota_update-260800550.zip
-  ota_sha256: 71cc95f63a941081a6b48cabc755ad5621b09a7bedf1cc9ccf019d809fffb80b
+  factory_link: https://release.calyxos.org/factory/felix/17/felix-factory-260800620.zip
+  factory_sha256: e7532259582da70725e1309fafdd6ccd1cfa1a5dacf0e187cb2524de759dabc3
+  ota_link: https://release.calyxos.org/ota/felix/17/felix-ota_update-260800620.zip
+  ota_sha256: c80515d43155d3285f18e45617607d9bda1ab4f775f71a56e252de6d6166b923
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel Tablet
   brand: pixel
   codename: tangorpro
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/tangorpro/17/tangorpro-factory-260800550.zip
-  factory_sha256: cf6b0088b1628e6beed8a35d10ba5e9468d042ac3254e5801c81ceae8e396a28
-  ota_link: https://release.calyxos.org/ota/tangorpro/17/tangorpro-ota_update-260800550.zip
-  ota_sha256: b0fcd1da1eb0989ef0db246cc12e41fb7a4be8a49aa0251d50294506c01ecc40
+  factory_link: https://release.calyxos.org/factory/tangorpro/17/tangorpro-factory-260800620.zip
+  factory_sha256: 76d3bf090720cbf830f8db0269983cb3b4e342b94080011f1ac23d7c6eb6d171
+  ota_link: https://release.calyxos.org/ota/tangorpro/17/tangorpro-ota_update-260800620.zip
+  ota_sha256: 0a3c4dcda097cec54c8bbfb83b72e28405a8726d717adb4d033c4f620b39eb1e
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 7a
   brand: pixel
   codename: lynx
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/lynx/17/lynx-factory-260800550.zip
-  factory_sha256: a4d22ab50d606c7e9bd6afae1b6f489063e89c27e4f81a8a98c0a9169ddfbf7d
-  ota_link: https://release.calyxos.org/ota/lynx/17/lynx-ota_update-260800550.zip
-  ota_sha256: e95924ae528a3c0c5b542c749c17042f88236aec27fb62ab2de020c10eb4cea6
+  factory_link: https://release.calyxos.org/factory/lynx/17/lynx-factory-260800620.zip
+  factory_sha256: f1da18013f1d9d531fdf2cd65f7c3ab18aa207eff86037f12f0926c767f78042
+  ota_link: https://release.calyxos.org/ota/lynx/17/lynx-ota_update-260800620.zip
+  ota_sha256: c1643daed9e7c8a07a4a35bf64ad587fdfcd7dcdcaafc8628bdcab2e46612271
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 7 Pro
   brand: pixel
   codename: cheetah
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/cheetah/17/cheetah-factory-260800550.zip
-  factory_sha256: '0964cce5d0c996235b8698fde1447883a1aea02608b082780eb3e7723840a788'
-  ota_link: https://release.calyxos.org/ota/cheetah/17/cheetah-ota_update-260800550.zip
-  ota_sha256: 4c5b8bc3d6ba39e6de315cadbde4258abe5074833e650dae3f9a03c9181ade22
+  factory_link: https://release.calyxos.org/factory/cheetah/17/cheetah-factory-260800620.zip
+  factory_sha256: 4327e36528051be096a822b9306e6c47ea037df8d76e2660acb4d8a42268855d
+  ota_link: https://release.calyxos.org/ota/cheetah/17/cheetah-ota_update-260800620.zip
+  ota_sha256: 833ff03e8eef7d7830f553742c69399889005c5bd6443df076c225631f743ba0
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 7
   brand: pixel
   codename: panther
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/panther/17/panther-factory-260800550.zip
-  factory_sha256: 15170d23a9e1e9aae9be7422de84a90fcdb9971829943e14f95ee0a11586bf87
-  ota_link: https://release.calyxos.org/ota/panther/17/panther-ota_update-260800550.zip
-  ota_sha256: fc2f289c85a4061342f9b8f32bcb76cce809bcb6248775641a36c4eaca1f235e
+  factory_link: https://release.calyxos.org/factory/panther/17/panther-factory-260800620.zip
+  factory_sha256: eeb80889801de64683564905dfcf208009e6761b88461f461f1829dc6cb81746
+  ota_link: https://release.calyxos.org/ota/panther/17/panther-ota_update-260800620.zip
+  ota_sha256: 2f678d37fc9ba1ce7196ddc6ea70f1713ddf0f44c88eba2cf6315031963b2a95
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 6a
   brand: pixel
   codename: bluejay
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/bluejay/17/bluejay-factory-260800550.zip
-  factory_sha256: d46ab33d9cec2cdbb75467e4e97661142e5d7c5ea8e83bba17d7398a8d38078f
-  ota_link: https://release.calyxos.org/ota/bluejay/17/bluejay-ota_update-260800550.zip
-  ota_sha256: 84f4adc57e25331b3a63bf85d9ba9c725a6142850357cb15f1385464df24ebbd
+  factory_link: https://release.calyxos.org/factory/bluejay/17/bluejay-factory-260800620.zip
+  factory_sha256: 3c45ce124897f1d6488ceb55cbea971882e37982fac64b5873f74680e5c1188e
+  ota_link: https://release.calyxos.org/ota/bluejay/17/bluejay-ota_update-260800620.zip
+  ota_sha256: 280c92ac832193aebf3ca1140d62faafee5087de5778de978acfeb94ad5fe291
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 6 Pro
   brand: pixel
   codename: raven
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/raven/17/raven-factory-260800550.zip
-  factory_sha256: 46d0233ff1f426228b81788eaa3310db8fdaaed90b9edc0319cfcd9e98c47edb
-  ota_link: https://release.calyxos.org/ota/raven/17/raven-ota_update-260800550.zip
-  ota_sha256: 868ad7c6c9c97f438439d2633694194c948d69b2b06bab3934fdf3c2f310a069
+  factory_link: https://release.calyxos.org/factory/raven/17/raven-factory-260800620.zip
+  factory_sha256: a0620d585cf114e4513174ad2556cd81e1ecb6e7bf300250c148964165e1b6db
+  ota_link: https://release.calyxos.org/ota/raven/17/raven-ota_update-260800620.zip
+  ota_sha256: 8e608acb5a5a8c7d0a169ead5b7f015a224a748757e6f734a42dcf8b162615fd
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 6
   brand: pixel
   codename: oriole
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/oriole/17/oriole-factory-260800550.zip
-  factory_sha256: 615c7359fe6f3fbd0db6270e81726ecee453bf4a7eea03ed0d53b5735aba4eb0
-  ota_link: https://release.calyxos.org/ota/oriole/17/oriole-ota_update-260800550.zip
-  ota_sha256: be007daab04bb263687c4aa13dfbb96f356bbfc74849db6b576b5e4adfffb45a
+  factory_link: https://release.calyxos.org/factory/oriole/17/oriole-factory-260800620.zip
+  factory_sha256: 3faba9e02d351ce277a9156c1082f5444153bc6bcb4771055d897166d67f3071
+  ota_link: https://release.calyxos.org/ota/oriole/17/oriole-ota_update-260800620.zip
+  ota_sha256: 02d014b03595ed8ebd5b59072744b0caf5092f3111911cec73b9d6f800014597
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: SHIFTphone 8
   brand: shift
   codename: otter
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: false
-  factory_link: https://release.calyxos.org/factory/otter/17/otter-factory-260800550.zip
-  factory_sha256: 1fb686ed31d4fc8ebdd5e3dcc53036e75044049d8fdaadaa6ef66cfdb761bc01
-  ota_link: https://release.calyxos.org/ota/otter/17/otter-ota_update-260800550.zip
-  ota_sha256: 8eb1a2bab199352f27beadc0f4cfbccc70abca2c302193a9992c55d4f49c4cd8
+  factory_link: https://release.calyxos.org/factory/otter/17/otter-factory-260800620.zip
+  factory_sha256: 96f6383e4895defc14c6cdab6b1dbff8122d1a9295031f54364e529258f1889e
+  ota_link: https://release.calyxos.org/ota/otter/17/otter-ota_update-260800620.zip
+  ota_sha256: 39f994cb13b7393eee821f638c0a3d45be2bb69df86e321ea8d85b8849cf96eb
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 5a (5G)
   brand: pixel
   codename: barbet
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/barbet/17/barbet-factory-260800550.zip
-  factory_sha256: a2d43654cc8c092d9ff8b639415ccf3c130994cf02db3ce2f26576647455679c
-  ota_link: https://release.calyxos.org/ota/barbet/17/barbet-ota_update-260800550.zip
-  ota_sha256: 2b4baa2bb4f7bba7bbf6fe886059ff07f7c1112d4a6532d1b2eae7ee367a69ec
+  factory_link: https://release.calyxos.org/factory/barbet/17/barbet-factory-260800620.zip
+  factory_sha256: f01e63b9aef33ff315fb508c2a65518700b3b81313e70aed5d81eff8e424e7ad
+  ota_link: https://release.calyxos.org/ota/barbet/17/barbet-ota_update-260800620.zip
+  ota_sha256: 82a02dbfcbf0f0aed28bd3d8d39504d04472cb6e213842f6dfda74c4865d22c5
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 4a (5G)
   brand: pixel
   codename: bramble
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/bramble/17/bramble-factory-260800550.zip
-  factory_sha256: 47bc17906fdf99d4c64dd55dba60ff0715a73e08defd455412f710da31837858
-  ota_link: https://release.calyxos.org/ota/bramble/17/bramble-ota_update-260800550.zip
-  ota_sha256: dc1b9602b1415a180d30c8a80da97815a604f47c18df07878785fa1b23b71619
+  factory_link: https://release.calyxos.org/factory/bramble/17/bramble-factory-260800620.zip
+  factory_sha256: 52dedebe2005a66f7a1652b7cc5c4774b1a94bcb795315a9e2f2b2320c188962
+  ota_link: https://release.calyxos.org/ota/bramble/17/bramble-ota_update-260800620.zip
+  ota_sha256: 1b89a6e90ac1f6327a30ea4699da36e14c75de2377729e4a717d898c434b41da
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 - name: Pixel 5
   brand: pixel
   codename: redfin
-  version: 8.0.5.50
+  version: 8.0.6.20
   android: '17'
   web_install: true
-  factory_link: https://release.calyxos.org/factory/redfin/17/redfin-factory-260800550.zip
-  factory_sha256: 00e834282d618802fa613c4ca486e35f977b8416223c5b3e283918369ea19cf9
-  ota_link: https://release.calyxos.org/ota/redfin/17/redfin-ota_update-260800550.zip
-  ota_sha256: 2326ba33f03f59b65108995054667d982ffec87681edcd146187c211519ef39b
+  factory_link: https://release.calyxos.org/factory/redfin/17/redfin-factory-260800620.zip
+  factory_sha256: e522d94f1cfdc05ed3a4fc30181c0fbd43a8b9b1c269797b91f315f32ca835fa
+  ota_link: https://release.calyxos.org/ota/redfin/17/redfin-ota_update-260800620.zip
+  ota_sha256: 186b348e203fd7dbfcb6f4dd1dc5a763c8881ebbb86f5bb80a5f3f862b8bdc47
   incremental_link:
   incremental_sha256:
   incremental_old_build:
-  date: '2026-11-28'
+  date: '2026-12-08'
 releases:
 - stable
 - beta

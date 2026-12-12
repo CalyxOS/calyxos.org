@@ -53,7 +53,7 @@ This step might fail if there is no internet connection. In that case, connect t
 ### Download factory image
 
 
-<a class="btn" href="https://release.calyxos.org/factory/cheetah/17/cheetah-factory-260800550.zip">Download CalyxOS Image</a>
+<a class="btn" href="https://release.calyxos.org/factory/cheetah/17/cheetah-factory-260800620.zip">Download CalyxOS Image</a>
 
 
 Save this image in the same directory as device-flasher. This image will **only** work for **Pixel 7 Pro (cheetah)**. Any attempt to install this image on a different device model may brick (destroy) the Android device.
@@ -66,10 +66,10 @@ Once downloaded, the next step is to verify the image. This step is optional, bu
 
 To verify the image, open a terminal window on the host computer where you saved the image and run the command:
 
-{% assign image = "https://release.calyxos.org/factory/cheetah/17/cheetah-factory-260800550.zip" | split: "/" | last %}
+{% assign image = "https://release.calyxos.org/factory/cheetah/17/cheetah-factory-260800620.zip" | split: "/" | last %}
 {% include install/linux_image_digest.md filename=image %}
 
-And ensure the result says `0964cce5d0c996235b8698fde1447883a1aea02608b082780eb3e7723840a788`. This is the unique digest of the image file. If it doesn't match, then you have a corrupted or incorrect file.
+And ensure the result says `4327e36528051be096a822b9306e6c47ea037df8d76e2660acb4d8a42268855d`. This is the unique digest of the image file. If it doesn't match, then you have a corrupted or incorrect file.
 
 ## Install CalyxOS
 

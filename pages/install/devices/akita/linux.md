@@ -53,7 +53,7 @@ This step might fail if there is no internet connection. In that case, connect t
 ### Download factory image
 
 
-<a class="btn" href="https://release.calyxos.org/factory/akita/17/akita-factory-260800550.zip">Download CalyxOS Image</a>
+<a class="btn" href="https://release.calyxos.org/factory/akita/17/akita-factory-260800620.zip">Download CalyxOS Image</a>
 
 
 Save this image in the same directory as device-flasher. This image will **only** work for **Pixel 8a (akita)**. Any attempt to install this image on a different device model may brick (destroy) the Android device.
@@ -66,10 +66,10 @@ Once downloaded, the next step is to verify the image. This step is optional, bu
 
 To verify the image, open a terminal window on the host computer where you saved the image and run the command:
 
-{% assign image = "https://release.calyxos.org/factory/akita/17/akita-factory-260800550.zip" | split: "/" | last %}
+{% assign image = "https://release.calyxos.org/factory/akita/17/akita-factory-260800620.zip" | split: "/" | last %}
 {% include install/linux_image_digest.md filename=image %}
 
-And ensure the result says `9cbad989c798bfaabb8e65a742e6906bb5315a7b21b2551dc5acb3429b17c519`. This is the unique digest of the image file. If it doesn't match, then you have a corrupted or incorrect file.
+And ensure the result says `e961c0e3209e7517893e14a280649b3d7b6b8ead04990cef2ceaf121d9a2f20c`. This is the unique digest of the image file. If it doesn't match, then you have a corrupted or incorrect file.
 
 ## Install CalyxOS
 

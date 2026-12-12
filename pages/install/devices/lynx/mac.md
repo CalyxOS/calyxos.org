@@ -53,7 +53,7 @@ This step might fail if there is no internet connection. In that case, connect t
 ### Download factory image
 
 
-<a class="btn" href="https://release.calyxos.org/factory/lynx/17/lynx-factory-260800550.zip">Download CalyxOS Image</a>
+<a class="btn" href="https://release.calyxos.org/factory/lynx/17/lynx-factory-260800620.zip">Download CalyxOS Image</a>
 
 
 Save this image in the same directory as device-flasher. This image will **only** work for **Pixel 7a (lynx)**. Any attempt to install this image on a different device model may brick (destroy) the Android device.
@@ -66,10 +66,10 @@ Once downloaded, the next step is to verify the image. This step is optional, bu
 
 To verify the image, open a terminal window on the host computer where you saved the image and run the command:
 
-{% assign image = "https://release.calyxos.org/factory/lynx/17/lynx-factory-260800550.zip" | split: "/" | last %}
+{% assign image = "https://release.calyxos.org/factory/lynx/17/lynx-factory-260800620.zip" | split: "/" | last %}
 {% include install/mac_image_digest.md filename=image %}
 
-And ensure the result says `a4d22ab50d606c7e9bd6afae1b6f489063e89c27e4f81a8a98c0a9169ddfbf7d`. This is the unique digest of the image file. If it doesn't match, then you have a corrupted or incorrect file.
+And ensure the result says `f1da18013f1d9d531fdf2cd65f7c3ab18aa207eff86037f12f0926c767f78042`. This is the unique digest of the image file. If it doesn't match, then you have a corrupted or incorrect file.
 
 ## Install CalyxOS
 

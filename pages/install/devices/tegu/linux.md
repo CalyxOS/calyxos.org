@@ -53,7 +53,7 @@ This step might fail if there is no internet connection. In that case, connect t
 ### Download factory image
 
 
-<a class="btn" href="https://release.calyxos.org/factory/tegu/17/tegu-factory-260800550.zip">Download CalyxOS Image</a>
+<a class="btn" href="https://release.calyxos.org/factory/tegu/17/tegu-factory-260800620.zip">Download CalyxOS Image</a>
 
 
 Save this image in the same directory as device-flasher. This image will **only** work for **Pixel 9a (tegu)**. Any attempt to install this image on a different device model may brick (destroy) the Android device.
@@ -66,10 +66,10 @@ Once downloaded, the next step is to verify the image. This step is optional, bu
 
 To verify the image, open a terminal window on the host computer where you saved the image and run the command:
 
-{% assign image = "https://release.calyxos.org/factory/tegu/17/tegu-factory-260800550.zip" | split: "/" | last %}
+{% assign image = "https://release.calyxos.org/factory/tegu/17/tegu-factory-260800620.zip" | split: "/" | last %}
 {% include install/linux_image_digest.md filename=image %}
 
-And ensure the result says `b81cc943f8d45ce55a8da01841a234bbeba88dad26cade473e07c3f28fb87065`. This is the unique digest of the image file. If it doesn't match, then you have a corrupted or incorrect file.
+And ensure the result says `01af5d90ecf3e623999814dce45f6b1145a4c4e1bdbd8aba42251ebed7702404`. This is the unique digest of the image file. If it doesn't match, then you have a corrupted or incorrect file.
 
 ## Install CalyxOS
 

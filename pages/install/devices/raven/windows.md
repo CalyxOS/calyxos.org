@@ -53,7 +53,7 @@ This step might fail if there is no internet connection. In that case, connect t
 ### Download factory image
 
 
-<a class="btn" href="https://release.calyxos.org/factory/raven/17/raven-factory-260800550.zip">Download CalyxOS Image</a>
+<a class="btn" href="https://release.calyxos.org/factory/raven/17/raven-factory-260800620.zip">Download CalyxOS Image</a>
 
 
 Save this image in the same directory as device-flasher. This image will **only** work for **Pixel 6 Pro (raven)**. Any attempt to install this image on a different device model may brick (destroy) the Android device.
@@ -66,10 +66,10 @@ Once downloaded, the next step is to verify the image. This step is optional, bu
 
 To verify the image, open a terminal window on the host computer where you saved the image and run the command:
 
-{% assign image = "https://release.calyxos.org/factory/raven/17/raven-factory-260800550.zip" | split: "/" | last %}
+{% assign image = "https://release.calyxos.org/factory/raven/17/raven-factory-260800620.zip" | split: "/" | last %}
 {% include install/windows_image_digest.md filename=image %}
 
-And ensure the result says `46d0233ff1f426228b81788eaa3310db8fdaaed90b9edc0319cfcd9e98c47edb`. This is the unique digest of the image file. If it doesn't match, then you have a corrupted or incorrect file.
+And ensure the result says `a0620d585cf114e4513174ad2556cd81e1ecb6e7bf300250c148964165e1b6db`. This is the unique digest of the image file. If it doesn't match, then you have a corrupted or incorrect file.
 
 ## Install CalyxOS
 
