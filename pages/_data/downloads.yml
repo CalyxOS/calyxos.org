@@ -1,6 +1,6 @@
 ---
 stable:
-- name: The Fairphone (Gen. 6)
+- name: The Fairphone (Gen. 6 and Gen. 6+)
   brand: fairphone
   codename: FP6
   version: 8.0.6.20
@@ -421,7 +421,7 @@ stable:
   incremental_old_build: '260800550'
   date: '2026-12-08'
 beta:
-- name: The Fairphone (Gen. 6)
+- name: The Fairphone (Gen. 6 and Gen. 6+)
   brand: fairphone
   codename: FP6
   version: 8.0.6.20
@@ -842,7 +842,7 @@ beta:
   incremental_old_build:
   date: '2026-12-08'
 security-express:
-- name: The Fairphone (Gen. 6)
+- name: The Fairphone (Gen. 6 and Gen. 6+)
   brand: fairphone
   codename: FP6
   version: 8.0.6.20
@@ -1263,7 +1263,7 @@ security-express:
   incremental_old_build:
   date: '2026-12-08'
 factory:
-- name: The Fairphone (Gen. 6)
+- name: The Fairphone (Gen. 6 and Gen. 6+)
   brand: fairphone
   codename: FP6
   version: 8.0.6.20
